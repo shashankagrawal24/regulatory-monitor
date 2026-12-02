@@ -1,15 +1,4 @@
 {
-  "2026-11-01": {
-    "SEBI": 0,
-    "RBI": 0,
-    "CBDT": 0,
-    "IRDAI": 2,
-    "PFRDA": 0,
-    "AMFI": 0,
-    "PIB": 1,
-    "Exchanges": 0,
-    "News": 100
-  },
   "2026-11-02": {
     "SEBI": 0,
     "RBI": 0,
@@ -339,5 +328,16 @@
     "PIB": 1,
     "Exchanges": 5,
     "News": 158
+  },
+  "2026-12-02": {
+    "SEBI": 2,
+    "RBI": 2,
+    "CBDT": 1,
+    "IRDAI": 0,
+    "PFRDA": 0,
+    "AMFI": 0,
+    "PIB": 1,
+    "Exchanges": 14,
+    "News": 161
   }
 }
