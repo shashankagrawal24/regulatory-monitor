@@ -1,26 +1,4 @@
 {
-  "2026-11-02": {
-    "SEBI": 0,
-    "RBI": 0,
-    "CBDT": 0,
-    "IRDAI": 0,
-    "PFRDA": 0,
-    "AMFI": 0,
-    "PIB": 1,
-    "Exchanges": 0,
-    "News": 86
-  },
-  "2026-11-03": {
-    "SEBI": 3,
-    "RBI": 0,
-    "CBDT": 0,
-    "IRDAI": 3,
-    "PFRDA": 0,
-    "AMFI": 0,
-    "PIB": 0,
-    "Exchanges": 7,
-    "News": 152
-  },
   "2026-11-04": {
     "SEBI": 1,
     "RBI": 3,
@@ -339,5 +317,16 @@
     "PIB": 1,
     "Exchanges": 14,
     "News": 161
+  },
+  "2026-12-04": {
+    "SEBI": 3,
+    "RBI": 1,
+    "CBDT": 0,
+    "IRDAI": 0,
+    "PFRDA": 0,
+    "AMFI": 0,
+    "PIB": 2,
+    "Exchanges": 18,
+    "News": 122
   }
 }
