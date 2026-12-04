@@ -320,13 +320,13 @@
   },
   "2026-12-04": {
     "SEBI": 3,
-    "RBI": 1,
-    "CBDT": 0,
+    "RBI": 5,
+    "CBDT": 1,
     "IRDAI": 0,
     "PFRDA": 0,
     "AMFI": 0,
-    "PIB": 2,
-    "Exchanges": 18,
-    "News": 122
+    "PIB": 0,
+    "Exchanges": 3,
+    "News": 201
   }
 }

@@ -405,17 +405,17 @@
     "protection": 7
   },
   "2026-12-04": {
-    "mutual_funds": 23,
-    "tax": 16,
-    "credit": 25,
+    "rates": 47,
+    "mutual_funds": 16,
+    "macro": 24,
+    "markets": 23,
+    "tax": 15,
+    "credit": 32,
     "deposits": 10,
-    "rates": 18,
-    "real_estate": 7,
-    "insurance": 9,
-    "markets": 20,
-    "macro": 13,
-    "gold": 8,
-    "protection": 6,
-    "pension": 3
+    "real_estate": 12,
+    "gold": 5,
+    "insurance": 4,
+    "pension": 1,
+    "protection": 2
   }
 }
