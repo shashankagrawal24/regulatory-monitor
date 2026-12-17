@@ -1,0 +1,5551 @@
+{
+  "version": "v4.0",
+  "date": "2026-12-17",
+  "generated": "2026-12-17T08:13:41.419539+05:30",
+  "cutoff": "2026-12-16T08:13:41.419539+05:30",
+  "total": 71,
+  "high_priority": 42,
+  "medium_priority": 29,
+  "views": {
+    "retail_users_most_affected": [
+      {
+        "title": "Income tax changes in 2026: New Income-tax Act, revised ITR rules and key relief measures taxpayers should...",
+        "retail_user_impact": 8,
+        "user_impact": "May affect your tax liability or filing process"
+      },
+      {
+        "title": "Wife files no ITR, gets an income tax notice for Rs 62.27 lakh unexplained joint property investment; she wins case in ITAT Jaipur and pays no tax;...",
+        "retail_user_impact": 8,
+        "user_impact": "May affect your tax liability or filing process"
+      },
+      {
+        "title": "5,000 SIP in equity mutual fund for 10 years: How much LTCG tax could you save if it is scrapped in Union Budget 2027?",
+        "retail_user_impact": 6,
+        "user_impact": "May affect your tax liability or filing process"
+      },
+      {
+        "title": "SBI lending rates rise by 50 bps: Check revised EBLR, RLLR and MCLR rates and their impact on loan EMIs",
+        "retail_user_impact": 6,
+        "user_impact": "May impact your loan EMIs, FD returns, or savings rates"
+      },
+      {
+        "title": "Income Tax | Bombay HC Permits Fresh ITR Filing and Quashes Reassessment Proceedings",
+        "retail_user_impact": 6,
+        "user_impact": "May affect your tax liability or filing process"
+      }
+    ],
+    "best_content_opportunities": [
+      {
+        "title": "Bank of Baroda, ICICI Bank and Bajaj Finance hike FD rates after RBI repo rate increase; check latest returns",
+        "engagement_potential": 9,
+        "content_angle": "Impact analysis: How this rate change affects your money",
+        "possible_formats": [
+          "reel",
+          "carousel",
+          "push_notification",
+          "blog"
+        ]
+      },
+      {
+        "title": "Income tax changes in 2026: New Income-tax Act, revised ITR rules and key relief measures taxpayers should...",
+        "engagement_potential": 9,
+        "content_angle": "Explainer: What this taxation change means for you",
+        "possible_formats": [
+          "reel",
+          "carousel",
+          "blog"
+        ]
+      },
+      {
+        "title": "IT Dept called ₹3.69 cr deposited by bangle traders in woman’s accounts ‘unexplained income’; why ITAT gave relief?",
+        "engagement_potential": 8,
+        "content_angle": "Educational explainer on this macro & economy development",
+        "possible_formats": [
+          "reel",
+          "carousel",
+          "push_notification",
+          "blog"
+        ]
+      },
+      {
+        "title": "5,000 SIP in equity mutual fund for 10 years: How much LTCG tax could you save if it is scrapped in Union Budget 2027?",
+        "engagement_potential": 7,
+        "content_angle": "Educational explainer on this taxation development",
+        "possible_formats": [
+          "reel",
+          "carousel",
+          "blog"
+        ]
+      },
+      {
+        "title": "SBI lending rates rise by 50 bps: Check revised EBLR, RLLR and MCLR rates and their impact on loan EMIs",
+        "engagement_potential": 7,
+        "content_angle": "Explainer: What this rates & monetary policy change means for you",
+        "possible_formats": [
+          "reel",
+          "carousel",
+          "push_notification",
+          "blog"
+        ]
+      }
+    ],
+    "action_required_items": [
+      {
+        "title": "IT Dept called ₹3.69 cr deposited by bangle traders in woman’s accounts ‘unexplained income’; why ITAT gave relief?",
+        "actionability": 8,
+        "action_type": "file",
+        "action_deadline": ""
+      },
+      {
+        "title": "SEBI tightens rules for gold ETF vaults from January 7: Full insurance, daily valuation, physical checks",
+        "actionability": 8,
+        "action_type": "verify",
+        "action_deadline": ""
+      },
+      {
+        "title": "Sebi cracks down on IPO grey market premiums, asks regulated entities to stop publishing GMP data",
+        "actionability": 8,
+        "action_type": "update",
+        "action_deadline": ""
+      },
+      {
+        "title": "IRDAI allows Prudential to be reclassified as investor in ICICI Life",
+        "actionability": 8,
+        "action_type": "file",
+        "action_deadline": ""
+      },
+      {
+        "title": "Flight cancelled? Know your rights on refunds, compensation and insurance",
+        "actionability": 8,
+        "action_type": "claim",
+        "action_deadline": ""
+      }
+    ],
+    "most_significant_regulatory": [
+      {
+        "title": "Availability of JIOBLACKROCK MUTUAL FUND for ongoing transactions on BSE StAR MF Platform",
+        "regulatory_importance": 5,
+        "regulator": "BSE"
+      },
+      {
+        "title": "नई निजी कारों और दुपहिया वाहनों के लिए बीमा वाहन के बीटा प्रारंभ के साथ बीमा सुगम बीमा लेनदेन प्रारंभ करता है / Bima Sugam Commences Insurance Tran...",
+        "regulatory_importance": 5,
+        "regulator": "IRDAI"
+      },
+      {
+        "title": "Launch of New Fund Offer (NFO) of TATA Mutual Fund on BSE StAR MF Platform",
+        "regulatory_importance": 3,
+        "regulator": "BSE"
+      },
+      {
+        "title": "Merger of Discontinued Plan(s) with the Continuing Plan(s) in certain schemes of ITI Mutual Fund on NSE MF Invest Platform",
+        "regulatory_importance": 3,
+        "regulator": "NSE"
+      },
+      {
+        "title": "Launch of Tata Fixed Maturity Plan Series 62 Scheme B (171 Days) NFO on NSE MF Invest Platform",
+        "regulatory_importance": 3,
+        "regulator": "NSE"
+      }
+    ]
+  },
+  "updates": [
+    {
+      "regulator": "BSE",
+      "title": "Launch of New Fund Offer (NFO) of TATA Mutual Fund on BSE StAR MF Platform",
+      "summary": "Launch of New Fund Offer (NFO) of TATA Mutual Fund on BSE StAR MF Platform",
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261216-29/20261216-29.pdf",
+      "pub_date": "Wed, 16 Dec 2026 13:40:18 GMT",
+      "category": "Mutual Funds",
+      "relevance": "HIGH",
+      "relevance_score": 15,
+      "source_type": "official",
+      "source_name": "BSE_Notices",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 3,
+      "retail_user_impact": 2,
+      "actionability": 0,
+      "engagement_potential": 3,
+      "topic_tags": [
+        "mutual_funds"
+      ],
+      "user_segment_tags": [
+        "mf_investors"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your mutual fund investments or SIPs",
+      "content_angle": "Educational explainer on this mutual funds development",
+      "affected_segments": [
+        "MF investors",
+        "SIP holders"
+      ],
+      "engagement_score": 3,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "03e8a4e4",
+      "also_covered_by": [],
+      "source_tier": "official",
+      "nw_angle": "portfolio_review",
+      "date_parsed": true,
+      "matched_keywords": [
+        "nfo",
+        "mutual fund",
+        "new fund offer",
+        "mf"
+      ],
+      "fulltext_status": "",
+      "word_count": 0,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "NSE",
+      "title": "Merger of Discontinued Plan(s) with the Continuing Plan(s) in certain schemes of ITI Mutual Fund on NSE MF Invest Platform",
+      "summary": "Merger of Discontinued Plan(s) with the Continuing Plan(s) in certain schemes of ITI Mutual Fund on NSE MF Invest Platform",
+      "url": "https://nsearchives.nseindia.com/content/circulars/NMF78017.zip",
+      "pub_date": "Wed, 16 Dec 2026 00:00:00 +0530",
+      "category": "Mutual Funds",
+      "relevance": "HIGH",
+      "relevance_score": 9,
+      "source_type": "official",
+      "source_name": "NSE_Circulars",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 3,
+      "retail_user_impact": 2,
+      "actionability": 0,
+      "engagement_potential": 3,
+      "topic_tags": [
+        "mutual_funds"
+      ],
+      "user_segment_tags": [
+        "mf_investors"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your mutual fund investments or SIPs",
+      "content_angle": "Educational explainer on this mutual funds development",
+      "affected_segments": [
+        "MF investors",
+        "SIP holders"
+      ],
+      "engagement_score": 3,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "2fea018b",
+      "also_covered_by": [
+        "NSE_Circulars",
+        "BSE_Notices"
+      ],
+      "source_tier": "official",
+      "nw_angle": "portfolio_review",
+      "date_parsed": true,
+      "matched_keywords": [
+        "mutual fund",
+        "mf"
+      ],
+      "fulltext_status": "",
+      "word_count": 0,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "BSE",
+      "title": "Availability of JIOBLACKROCK MUTUAL FUND for ongoing transactions on BSE StAR MF Platform",
+      "summary": "Availability of JIOBLACKROCK MUTUAL FUND for ongoing transactions on BSE StAR MF Platform",
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261216-30/20261216-30.pdf",
+      "pub_date": "Wed, 16 Dec 2026 13:40:45 GMT",
+      "category": "Mutual Funds",
+      "relevance": "HIGH",
+      "relevance_score": 9,
+      "source_type": "official",
+      "source_name": "BSE_Notices",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 5,
+      "retail_user_impact": 2,
+      "actionability": 0,
+      "engagement_potential": 3,
+      "topic_tags": [
+        "mutual_funds"
+      ],
+      "user_segment_tags": [
+        "mf_investors"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your mutual fund investments or SIPs",
+      "content_angle": "Educational explainer on this mutual funds development",
+      "affected_segments": [
+        "MF investors",
+        "SIP holders"
+      ],
+      "engagement_score": 3,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "ec38aa4f",
+      "also_covered_by": [],
+      "source_tier": "official",
+      "nw_angle": "portfolio_review",
+      "date_parsed": true,
+      "matched_keywords": [
+        "mutual fund",
+        "mf"
+      ],
+      "fulltext_status": "",
+      "word_count": 0,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "NSE",
+      "title": "Launch of Tata Fixed Maturity Plan Series 62 Scheme B (171 Days) NFO on NSE MF Invest Platform",
+      "summary": "Launch of Tata Fixed Maturity Plan Series 62 Scheme B (171 Days) NFO on NSE MF Invest Platform",
+      "url": "https://nsearchives.nseindia.com/content/circulars/NMF78012.pdf",
+      "pub_date": "Wed, 16 Dec 2026 00:00:00 +0530",
+      "category": "Mutual Funds",
+      "relevance": "HIGH",
+      "relevance_score": 8,
+      "source_type": "official",
+      "source_name": "NSE_Circulars",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 3,
+      "retail_user_impact": 0,
+      "actionability": 0,
+      "engagement_potential": 3,
+      "topic_tags": [
+        "mutual_funds"
+      ],
+      "user_segment_tags": [
+        "mf_investors"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your mutual fund investments or SIPs",
+      "content_angle": "Educational explainer on this mutual funds development",
+      "affected_segments": [
+        "MF investors",
+        "SIP holders"
+      ],
+      "engagement_score": 3,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "430cc4ab",
+      "also_covered_by": [],
+      "source_tier": "official",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "nfo",
+        "mf"
+      ],
+      "fulltext_status": "",
+      "word_count": 0,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "RBI",
+      "title": "Bank of Baroda, ICICI Bank and Bajaj Finance hike FD rates after RBI repo rate increase; check latest returns",
+      "summary": "While Bank of Baroda has increased rates by up to 35 basis points (bps), ICICI Bank has raised select FD rates by up to 45 bps. Non-banking financial company Bajaj Finance has also announced an increase of up to 35 bps on its fixed deposits.",
+      "url": "https://www.livemint.com/money/personal-finance/bank-of-baroda-icici-bank-and-bajaj-finance-hike-fd-rates-after-rbi-repo-rate-increase-check-latest-returns-11797419093967.html",
+      "pub_date": "Wed, 16 Dec 2026 18:17:44 +0530",
+      "category": "Rates & Monetary Policy",
+      "relevance": "HIGH",
+      "relevance_score": 11,
+      "source_type": "tier1_news",
+      "source_name": "Mint_Money",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 1,
+      "retail_user_impact": 4,
+      "actionability": 6,
+      "engagement_potential": 9,
+      "topic_tags": [
+        "credit",
+        "deposits",
+        "gold",
+        "rates"
+      ],
+      "user_segment_tags": [
+        "families",
+        "retirees"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May impact your loan EMIs, FD returns, or savings rates",
+      "content_angle": "Impact analysis: How this rate change affects your money",
+      "affected_segments": [
+        "borrowers",
+        "FD holders",
+        "salaried"
+      ],
+      "engagement_score": 9,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "reel",
+        "carousel",
+        "push_notification",
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "file",
+      "action_deadline": "",
+      "cluster_id": "0a863d64",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "portfolio_review",
+      "date_parsed": true,
+      "matched_keywords": [
+        "fd rate",
+        "rate increase",
+        "repo rate"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 608,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Income tax changes in 2026: New Income-tax Act, revised ITR rules and key relief measures taxpayers should...",
+      "summary": "Income tax changes in 2026: New Income-tax Act, revised ITR rules and key relief measures taxpayers should... Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNUjZYVU1sM0xybkU5eF9NeEc1WTJjOUwzNk9KeGt2ZXprNTFWX3pXc3R2NUhtVHU3UTZ4YllKcWE1bXZnb3dqZ1p5bnJmcDAyYVVvUElUMVlqelFpb2Z1Uk9kX3RnNVQ1NVRIUnpVWkZjbVBpbFVWZ09BemVXSXRBRE8tRUJUY1JZVUV0c29fUWdYbDlEdjJ2ZF9CQmoyYUhyZHc4MGo2c002RGtWYVF2SUNLc3NTYngxLXhPdWRWRjlxVWhVRHdsOFd3YmlfQ3VSRHRKM2lsaVRMN3FkY3ZMLXVSdmNZdEpWejBSVW9UMVBDWXBQUloxb193a3pkS1NoQ1FaQnFXek1jZkVlcDBCcdIBlgJBVV95cUxQN3FSR2l2enlrM2lmZkQ3YTE2THJMR2JIeW1mN1llUmppUTRvMGFJRTJ5MlZKY1JzcE9QSXJnemRLZGFjb2V0Qmp4Y015UVBobFdNWEE3cGdWNk9odVVzeDhXekR1NmpZQTZtTHA3MjNYTDJIdEhJZlpQRy05aXRoT1pKbF81LWxvQVJtcjVOMzBIeWV2US1LLTVqS1dFSGc0YWluWjUyQ0dsQnlERHdFUGY4RElXb2dXU29mUG1BSWlsdkt0YWtsb285ZlAzd2VsX1laSGZrY0ZFakRLblZnWWRrZHE0ZS1wYUZJRmZIQ3R4VGQ1WHpTZ3VXZm95OHJQcFp5ZDZaZW5aOWNaWV9SY3dJUTlfQQ?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 11:27:04 GMT",
+      "category": "Taxation",
+      "relevance": "HIGH",
+      "relevance_score": 10,
+      "source_type": "tier2_news",
+      "source_name": "Moneycontrol_PF",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 2,
+      "retail_user_impact": 8,
+      "actionability": 3,
+      "engagement_potential": 9,
+      "topic_tags": [
+        "tax"
+      ],
+      "user_segment_tags": [
+        "taxpayers"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your tax liability or filing process",
+      "content_angle": "Explainer: What this taxation change means for you",
+      "affected_segments": [
+        "taxpayers",
+        "salaried",
+        "equity investors",
+        "HNIs"
+      ],
+      "engagement_score": 9,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "reel",
+        "carousel",
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "update",
+      "action_deadline": "",
+      "cluster_id": "4bc7eb39",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "tax_optimization",
+      "date_parsed": true,
+      "matched_keywords": [
+        "income-tax",
+        "income tax",
+        "itr"
+      ],
+      "fulltext_status": "",
+      "word_count": 0,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "CBDT",
+      "title": "IT Dept called ₹3.69 cr deposited by bangle traders in woman’s accounts ‘unexplained income’; why ITAT gave relief?",
+      "summary": "The ruling highlights that large deposits alone do not establish undisclosed income. However, taxpayers must still explain the nature and source of transactions and maintain adequate documentation.",
+      "url": "https://www.livemint.com/money/it-dept-called-rs-3-69-cr-deposited-by-bangle-traders-in-woman-s-accounts-unexplained-income-why-itat-gave-relief-11797432582806.html",
+      "pub_date": "Wed, 16 Dec 2026 20:44:04 +0530",
+      "category": "Macro & Economy",
+      "relevance": "HIGH",
+      "relevance_score": 5,
+      "source_type": "tier1_news",
+      "source_name": "Mint_Money",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 2,
+      "retail_user_impact": 4,
+      "actionability": 8,
+      "engagement_potential": 8,
+      "topic_tags": [
+        "tax"
+      ],
+      "user_segment_tags": [
+        "taxpayers"
+      ],
+      "content_tags": [
+        "alert",
+        "explainer"
+      ],
+      "user_impact": "Broader economic signal that may affect your portfolio",
+      "content_angle": "Educational explainer on this macro & economy development",
+      "affected_segments": [
+        "all investors"
+      ],
+      "engagement_score": 8,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "reel",
+        "carousel",
+        "push_notification",
+        "blog"
+      ],
+      "story_maturity": "evergreen",
+      "evergreen_or_breaking": "evergreen",
+      "action_type": "file",
+      "action_deadline": "",
+      "cluster_id": "3a3d777c",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "tax_optimization",
+      "date_parsed": true,
+      "matched_keywords": [
+        "it dept"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 521,
+      "fulltext_keywords": [
+        "income tax"
+      ]
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "5,000 SIP in equity mutual fund for 10 years: How much LTCG tax could you save if it is scrapped in Union Budget 2027?",
+      "summary": "5,000 SIP in equity mutual fund for 10 years: How much LTCG tax could you save if it is scrapped in Union Budget 2027? Cafemutual",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZ2dsNXlfR1pwZUkwZldKVEI0dkI0c1kzbHNUUmdyencybmlrZzBWd3ZaYXo3Zk9VenVQY1l3eTdBZzBqR2wzUjl0NnJleHEzczNiWjFzZzFUS3E2bi1KYkhuNHBXSmZYX0ZPLWdXYjhJRkJaQXdONVJMVUNUVFVfVW1BbHdVVFF2VkZnWVhjUVljLXZwSUVxa3RGeFppMWt5N3hqN0lVWkZLd1JqQy1rdVVBbW81X19pUC1KQUNwNTRibEg2YjFKY3dsLU95TERBZ1BRb2ZaNWlNYmliM0VWNWg4dkxjUElWVEx4UnJPbGNMdw?oc=5",
+      "pub_date": "Thu, 17 Dec 2026 02:28:19 GMT",
+      "category": "Taxation",
+      "relevance": "HIGH",
+      "relevance_score": 16,
+      "source_type": "tier2_news",
+      "source_name": "Cafemutual",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 0,
+      "retail_user_impact": 6,
+      "actionability": 0,
+      "engagement_potential": 7,
+      "topic_tags": [
+        "tax",
+        "mutual_funds",
+        "markets",
+        "macro"
+      ],
+      "user_segment_tags": [
+        "mf_investors",
+        "taxpayers"
+      ],
+      "content_tags": [
+        "reaction"
+      ],
+      "user_impact": "May affect your tax liability or filing process",
+      "content_angle": "Educational explainer on this taxation development",
+      "affected_segments": [
+        "taxpayers",
+        "salaried",
+        "equity investors",
+        "HNIs"
+      ],
+      "engagement_score": 7,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "reel",
+        "carousel",
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "d0694941",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "tax_optimization",
+      "date_parsed": true,
+      "matched_keywords": [
+        "ltcg",
+        "budget",
+        "sip",
+        "union budget",
+        "mutual fund"
+      ],
+      "fulltext_status": "",
+      "word_count": 0,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "SBI lending rates rise by 50 bps: Check revised EBLR, RLLR and MCLR rates and their impact on loan EMIs",
+      "summary": "SBI has increased EBLR and RLLR by 50 basis points and raised MCLR by up to 15 basis points from December 15, 2026. Check the revised lending rates and understand how the changes could affect home and car loan EMIs.",
+      "url": "https://www.livemint.com/money/personal-finance/sbi-lending-rates-rise-by-50-bps-check-revised-eblr-rllr-and-mclr-rates-and-their-impact-on-loan-emis-11797415052301.html",
+      "pub_date": "Wed, 16 Dec 2026 15:51:47 +0530",
+      "category": "Rates & Monetary Policy",
+      "relevance": "HIGH",
+      "relevance_score": 14,
+      "source_type": "tier1_news",
+      "source_name": "Mint_Money",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 2,
+      "retail_user_impact": 6,
+      "actionability": 6,
+      "engagement_potential": 7,
+      "topic_tags": [
+        "credit",
+        "insurance",
+        "rates"
+      ],
+      "user_segment_tags": [
+        "borrowers",
+        "insurance_holders",
+        "stock_traders"
+      ],
+      "content_tags": [
+        "explainer"
+      ],
+      "user_impact": "May impact your loan EMIs, FD returns, or savings rates",
+      "content_angle": "Explainer: What this rates & monetary policy change means for you",
+      "affected_segments": [
+        "borrowers",
+        "FD holders",
+        "salaried"
+      ],
+      "engagement_score": 7,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "reel",
+        "carousel",
+        "push_notification",
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "update",
+      "action_deadline": "",
+      "cluster_id": "43428d1f",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "eblr",
+        "mclr",
+        "loan",
+        "lending rate",
+        "emi"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 486,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Income Tax | No TDS on Dealer Discounts and Defective Product Rebates: ITAT Mumbai",
+      "summary": "The post No TDS on Dealer Discounts and Defective Product Rebates: ITAT Mumbai appeared first on TaxGuru .",
+      "url": "https://taxguru.in/income-tax/no-tds-dealer-discounts-defective-product-rebates-itat-mumbai.html",
+      "pub_date": "Thu, 17 Dec 2026 02:27:48 +0000",
+      "category": "Taxation",
+      "relevance": "HIGH",
+      "relevance_score": 14,
+      "source_type": "tier2_news",
+      "source_name": "TaxGuru_IncomeTax",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 4,
+      "actionability": 3,
+      "engagement_potential": 7,
+      "topic_tags": [
+        "insurance",
+        "tax"
+      ],
+      "user_segment_tags": [
+        "insurance_holders",
+        "taxpayers"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your tax liability or filing process",
+      "content_angle": "Educational explainer on this taxation development",
+      "affected_segments": [
+        "taxpayers",
+        "salaried",
+        "equity investors",
+        "HNIs"
+      ],
+      "engagement_score": 7,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "reel",
+        "carousel",
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "switch",
+      "action_deadline": "",
+      "cluster_id": "86b03e17",
+      "also_covered_by": [
+        "TaxGuru"
+      ],
+      "source_tier": "tier2_news",
+      "nw_angle": "tax_optimization",
+      "date_parsed": true,
+      "matched_keywords": [
+        "tds on",
+        "income tax",
+        "tds",
+        "rebate"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 9081,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Income Tax | Bombay HC Permits Fresh ITR Filing and Quashes Reassessment Proceedings",
+      "summary": "The post Bombay HC Permits Fresh ITR Filing and Quashes Reassessment Proceedings appeared first on TaxGuru .",
+      "url": "https://taxguru.in/income-tax/bombay-hc-permits-fresh-itr-filing-quashes-reassessment-proceedings.html",
+      "pub_date": "Wed, 16 Dec 2026 17:39:17 +0000",
+      "category": "Taxation",
+      "relevance": "HIGH",
+      "relevance_score": 11,
+      "source_type": "tier2_news",
+      "source_name": "TaxGuru_IncomeTax",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 6,
+      "actionability": 6,
+      "engagement_potential": 7,
+      "topic_tags": [
+        "mutual_funds",
+        "tax"
+      ],
+      "user_segment_tags": [
+        "insurance_holders",
+        "mf_investors",
+        "taxpayers"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your tax liability or filing process",
+      "content_angle": "Educational explainer on this taxation development",
+      "affected_segments": [
+        "taxpayers",
+        "salaried",
+        "equity investors",
+        "HNIs"
+      ],
+      "engagement_score": 7,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "reel",
+        "carousel",
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "file",
+      "action_deadline": "31 october 2018",
+      "cluster_id": "fac38bf0",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "tax_optimization",
+      "date_parsed": true,
+      "matched_keywords": [
+        "income tax",
+        "itr",
+        "itr filing"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 1994,
+      "fulltext_keywords": [
+        "it act"
+      ]
+    },
+    {
+      "regulator": "CBDT",
+      "title": "Wife files no ITR, gets an income tax notice for Rs 62.27 lakh unexplained joint property investment; she wins case in ITAT Jaipur and pays no tax;...",
+      "summary": "The Jaipur ITAT granted Section 54 relief to an NRI taxpayer even though she filed her return late. So in this case a, wife got income tax notice for unexplained property of Rs 62.27 brought jointly with husband. The AO treated her share as unexplained investment, but ITAT Jaipur made it tax free. Know why",
+      "url": "https://economictimes.indiatimes.com/wealth/tax/wife-files-no-itr-gets-an-income-tax-notice-for-rs-62-27-lakh-unexplained-joint-property-investment-she-wins-case-in-itat-jaipur-and-pays-no-tax-know-how/articleshow/136790067.cms",
+      "pub_date": "Thu, 17 Dec 2026 07:00:00 +0530",
+      "category": "Taxation",
+      "relevance": "HIGH",
+      "relevance_score": 10,
+      "source_type": "tier1_news",
+      "source_name": "ET_Wealth_Tax",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 8,
+      "actionability": 3,
+      "engagement_potential": 7,
+      "topic_tags": [
+        "mutual_funds",
+        "tax"
+      ],
+      "user_segment_tags": [
+        "hni",
+        "mf_investors",
+        "taxpayers"
+      ],
+      "content_tags": [
+        "explainer"
+      ],
+      "user_impact": "May affect your tax liability or filing process",
+      "content_angle": "Educational explainer on this taxation development",
+      "affected_segments": [
+        "taxpayers",
+        "salaried",
+        "equity investors",
+        "HNIs"
+      ],
+      "engagement_score": 7,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "reel",
+        "carousel",
+        "blog"
+      ],
+      "story_maturity": "evergreen",
+      "evergreen_or_breaking": "evergreen",
+      "action_type": "file",
+      "action_deadline": "",
+      "cluster_id": "1f852445",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "tax_optimization",
+      "date_parsed": true,
+      "matched_keywords": [
+        "income tax",
+        "itr"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 1276,
+      "fulltext_keywords": [
+        "capital gain",
+        "ltcg",
+        "income tax return"
+      ]
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Senior citizen FD rates in December 2026: Which bank offers highest returns after rate hikes?",
+      "summary": "Major Indian banks offer senior citizens fixed deposit interest rates up to 7.85 percent in December 2026. IndusInd Bank leads with 7.85 percent, followed by IDFC FIRST Bank and Kotak Mahindra Bank at",
+      "url": "https://www.cnbctv18.com/personal-finance/senior-citizen-fd-rates-december-2026-sbi-hdfc-icici-axis-kotak-bank-of-baroda-20055879.htm",
+      "pub_date": "Wed, 16 Dec 2026 20:07:39 +0530",
+      "category": "Rates & Monetary Policy",
+      "relevance": "HIGH",
+      "relevance_score": 9,
+      "source_type": "tier1_news",
+      "source_name": "CNBCTV18_PF",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 6,
+      "actionability": 6,
+      "engagement_potential": 7,
+      "topic_tags": [
+        "deposits",
+        "rates"
+      ],
+      "user_segment_tags": [
+        "families",
+        "retirees"
+      ],
+      "content_tags": [
+        "reaction",
+        "comparison"
+      ],
+      "user_impact": "May impact your loan EMIs, FD returns, or savings rates",
+      "content_angle": "Impact analysis: How this rate change affects your money",
+      "affected_segments": [
+        "borrowers",
+        "FD holders",
+        "salaried"
+      ],
+      "engagement_score": 7,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "reel",
+        "carousel",
+        "push_notification",
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "file",
+      "action_deadline": "",
+      "cluster_id": "836b8bef",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "family_finance",
+      "date_parsed": true,
+      "matched_keywords": [
+        "fd rate",
+        "rate hike"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 1042,
+      "fulltext_keywords": [
+        "deposit rate"
+      ]
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Income Tax | Section 194J TDS Cannot Automatically Deny Section 44AD Benefit: ITAT Mumbai",
+      "summary": "The post Section 194J TDS Cannot Automatically Deny Section 44AD Benefit: ITAT Mumbai appeared first on TaxGuru .",
+      "url": "https://taxguru.in/income-tax/section-194j-tds-cannot-automatically-deny-section-44ad-benefit-itat-mumbai.html",
+      "pub_date": "Thu, 17 Dec 2026 02:21:30 +0000",
+      "category": "Taxation",
+      "relevance": "HIGH",
+      "relevance_score": 8,
+      "source_type": "tier2_news",
+      "source_name": "TaxGuru_IncomeTax",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 4,
+      "actionability": 6,
+      "engagement_potential": 7,
+      "topic_tags": [
+        "tax"
+      ],
+      "user_segment_tags": [
+        "hni",
+        "insurance_holders",
+        "taxpayers"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your tax liability or filing process",
+      "content_angle": "Educational explainer on this taxation development",
+      "affected_segments": [
+        "taxpayers",
+        "salaried",
+        "equity investors",
+        "HNIs"
+      ],
+      "engagement_score": 7,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "reel",
+        "carousel",
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "file",
+      "action_deadline": "",
+      "cluster_id": "715b8ec3",
+      "also_covered_by": [
+        "TaxGuru_IncomeTax",
+        "TaxGuru"
+      ],
+      "source_tier": "tier2_news",
+      "nw_angle": "tax_optimization",
+      "date_parsed": true,
+      "matched_keywords": [
+        "income tax",
+        "tds"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 2905,
+      "fulltext_keywords": [
+        "income-tax"
+      ]
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Income Tax | TPO Cannot Fix Nil ALP Without Prescribed Benchmarking; Non-Deduction of TDS Cannot Bar Depreciation: ITAT Mumbai",
+      "summary": "The post TPO Cannot Fix Nil ALP Without Prescribed Benchmarking; Non-Deduction of TDS Cannot Bar Depreciation: ITAT Mumbai appeared first on TaxGuru .",
+      "url": "https://taxguru.in/income-tax/tpo-cannot-fix-nil-alp-without-prescribed-benchmarking-non-deduction-tds-cannot-bar-depreciation-itat-mumbai.html",
+      "pub_date": "Wed, 16 Dec 2026 18:09:14 +0000",
+      "category": "Taxation",
+      "relevance": "HIGH",
+      "relevance_score": 7,
+      "source_type": "tier2_news",
+      "source_name": "TaxGuru_IncomeTax",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 4,
+      "actionability": 6,
+      "engagement_potential": 7,
+      "topic_tags": [
+        "tax"
+      ],
+      "user_segment_tags": [
+        "taxpayers"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your tax liability or filing process",
+      "content_angle": "Educational explainer on this taxation development",
+      "affected_segments": [
+        "taxpayers",
+        "salaried",
+        "equity investors",
+        "HNIs"
+      ],
+      "engagement_score": 7,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "reel",
+        "carousel",
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "file",
+      "action_deadline": "",
+      "cluster_id": "09b77f39",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "tax_optimization",
+      "date_parsed": true,
+      "matched_keywords": [
+        "income tax",
+        "tds"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 11260,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "CBDT",
+      "title": "Income Tax | Section 80P Deduction Allowed After Condonation of Delay in Filing ITR: ITAT Cochin",
+      "summary": "The post Section 80P Deduction Allowed After Condonation of Delay in Filing ITR: ITAT Cochin appeared first on TaxGuru .",
+      "url": "https://taxguru.in/income-tax/section-80p-deduction-allowed-condonation-delay-filing-itr-itat-cochin.html",
+      "pub_date": "Wed, 16 Dec 2026 18:06:13 +0000",
+      "category": "Taxation",
+      "relevance": "HIGH",
+      "relevance_score": 7,
+      "source_type": "tier2_news",
+      "source_name": "TaxGuru_IncomeTax",
+      "circular_ref": "Circular No. 13/2023",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 6,
+      "actionability": 6,
+      "engagement_potential": 7,
+      "topic_tags": [
+        "credit",
+        "deposits",
+        "tax"
+      ],
+      "user_segment_tags": [
+        "borrowers",
+        "insurance_holders",
+        "taxpayers"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your tax liability or filing process",
+      "content_angle": "Educational explainer on this taxation development",
+      "affected_segments": [
+        "taxpayers",
+        "salaried",
+        "equity investors",
+        "HNIs"
+      ],
+      "engagement_score": 7,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "reel",
+        "carousel",
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "file",
+      "action_deadline": "",
+      "cluster_id": "518c5c7e",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "tax_optimization",
+      "date_parsed": true,
+      "matched_keywords": [
+        "income tax",
+        "itr"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 2911,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Income Tax | Section 234E Late Fee for Pre-June 2015 TDS Period Invalid: ITAT Chennai",
+      "summary": "The post Section 234E Late Fee for Pre-June 2015 TDS Period Invalid: ITAT Chennai appeared first on TaxGuru .",
+      "url": "https://taxguru.in/income-tax/section-234e-late-fee-pre-june-2015-tds-period-invalid-itat-chennai.html",
+      "pub_date": "Wed, 16 Dec 2026 18:04:16 +0000",
+      "category": "Taxation",
+      "relevance": "HIGH",
+      "relevance_score": 7,
+      "source_type": "tier2_news",
+      "source_name": "TaxGuru_IncomeTax",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 4,
+      "actionability": 6,
+      "engagement_potential": 7,
+      "topic_tags": [
+        "tax"
+      ],
+      "user_segment_tags": [
+        "taxpayers"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your tax liability or filing process",
+      "content_angle": "Educational explainer on this taxation development",
+      "affected_segments": [
+        "taxpayers",
+        "salaried",
+        "equity investors",
+        "HNIs"
+      ],
+      "engagement_score": 7,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "reel",
+        "carousel",
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "file",
+      "action_deadline": "14 and 2014",
+      "cluster_id": "4a2bfc2f",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "tax_optimization",
+      "date_parsed": true,
+      "matched_keywords": [
+        "income tax",
+        "tds"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 3680,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Custom Duty | ER-2 Returns Disclosure Bars Extended Customs Duty Demand: CESTAT Delhi",
+      "summary": "The post ER-2 Returns Disclosure Bars Extended Customs Duty Demand: CESTAT Delhi appeared first on TaxGuru .",
+      "url": "https://taxguru.in/custom-duty/er-2-returns-disclosure-bars-extended-customs-duty-demand-cestat-delhi.html",
+      "pub_date": "Thu, 17 Dec 2026 02:01:26 +0000",
+      "category": "Regulatory Update",
+      "relevance": "HIGH",
+      "relevance_score": 5,
+      "source_type": "tier2_news",
+      "source_name": "TaxGuru",
+      "circular_ref": "Notification No. 52/2003",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 2,
+      "actionability": 6,
+      "engagement_potential": 6,
+      "topic_tags": [
+        "macro",
+        "pension"
+      ],
+      "user_segment_tags": [
+        "retirees",
+        "taxpayers"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "Regulatory development relevant to your finances",
+      "content_angle": "Educational explainer on this regulatory update development",
+      "affected_segments": [
+        "all investors"
+      ],
+      "engagement_score": 6,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "file",
+      "action_deadline": "",
+      "cluster_id": "77a4dd02",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "tax_optimization",
+      "date_parsed": true,
+      "matched_keywords": [
+        "customs duty",
+        "disclosure"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 4802,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "US Stock Markets Today: Nasdaq futures rise as Nvidia, Anthropic, chip stocks rally ahead of retail sales, PMI data",
+      "summary": "US stock market futures climbed as Nvidia, Anthropic and major chip stocks rallied in pre-market trade. Investors now await US retail sales and PMI data for fresh cues on consumer demand, economic growth and the Federal Reserve's rate outlook",
+      "url": "https://www.livemint.com/market/stock-market-news/us-stock-markets-today-nasdaq-futures-rise-as-nvidia-anthropic-chip-stocks-rally-ahead-of-retail-sales-pmi-data-11797422744813.html",
+      "pub_date": "Wed, 16 Dec 2026 17:49:23 +0530",
+      "category": "Macro & Economy",
+      "relevance": "HIGH",
+      "relevance_score": 12,
+      "source_type": "tier1_news",
+      "source_name": "Mint_Market",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 0,
+      "retail_user_impact": 2,
+      "actionability": 3,
+      "engagement_potential": 5,
+      "topic_tags": [
+        "credit",
+        "macro",
+        "markets"
+      ],
+      "user_segment_tags": [
+        "borrowers",
+        "stock_traders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "Broader economic signal that may affect your portfolio",
+      "content_angle": "Educational explainer on this macro & economy development",
+      "affected_segments": [
+        "all investors"
+      ],
+      "engagement_score": 5,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "052321f4",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "futures",
+        "nasdaq",
+        "stock market",
+        "economic growth"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 742,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Rupee sheds 12 paise to settle at 92.11 against U.S. dollar",
+      "summary": "Higher crude oil prices, a stronger dollar and weak equity markets weighed on the rupee, though optimism over the India-U.S. interim trade deal and foreign fund inflows limited the fall",
+      "url": "https://www.thehindu.com/business/rupee-sheds-12-paise-to-settle-at-9211-against-us-dollar/article71822251.ece",
+      "pub_date": "Wed, 16 Dec 2026 16:26:12 +0530",
+      "category": "Macro & Economy",
+      "relevance": "HIGH",
+      "relevance_score": 11,
+      "source_type": "tier2_news",
+      "source_name": "Hindu_Business",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 0,
+      "actionability": 6,
+      "engagement_potential": 5,
+      "topic_tags": [
+        "macro",
+        "markets"
+      ],
+      "user_segment_tags": [
+        "all_investors"
+      ],
+      "content_tags": [
+        "reaction"
+      ],
+      "user_impact": "Broader economic signal that may affect your portfolio",
+      "content_angle": "Educational explainer on this macro & economy development",
+      "affected_segments": [
+        "all investors"
+      ],
+      "engagement_score": 5,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "switch",
+      "action_deadline": "",
+      "cluster_id": "12a7b70e",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "portfolio_review",
+      "date_parsed": true,
+      "matched_keywords": [
+        "crude oil",
+        "rupee",
+        "oil price",
+        "equity market"
+      ],
+      "fulltext_status": "paywalled",
+      "word_count": 476,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "RBI",
+      "title": "Looking for best FD and RD rates? This fintech platform brings multiple bank and NBFC deposit options under one roof",
+      "summary": "Investors can now compare fixed and recurring deposit options from multiple banks and NBFCs on a single digital platform. It allows users to compare rates and choose deposits based on their savings goals.",
+      "url": "https://www.livemint.com/money/personal-finance/looking-for-best-fd-and-rd-rates-this-fintech-platform-brings-multiple-bank-and-nbfc-deposit-options-under-one-roof-11797413186968.html",
+      "pub_date": "Wed, 16 Dec 2026 15:37:34 +0530",
+      "category": "Deposits & Savings",
+      "relevance": "HIGH",
+      "relevance_score": 9,
+      "source_type": "tier1_news",
+      "source_name": "Mint_Money",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 6,
+      "actionability": 6,
+      "engagement_potential": 5,
+      "topic_tags": [
+        "credit",
+        "deposits",
+        "rates"
+      ],
+      "user_segment_tags": [
+        "all_investors"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May impact your FD, PPF, or small savings returns",
+      "content_angle": "Educational explainer on this deposits & savings development",
+      "affected_segments": [
+        "conservative investors",
+        "retirees",
+        "salaried"
+      ],
+      "engagement_score": 5,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "switch",
+      "action_deadline": "",
+      "cluster_id": "c8d2775b",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "fintech",
+        "options",
+        "nbfc"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 391,
+      "fulltext_keywords": [
+        "repo rate"
+      ]
+    },
+    {
+      "regulator": "SEBI",
+      "title": "SEBI tightens rules for gold ETF vaults from January 7: Full insurance, daily valuation, physical checks",
+      "summary": "The new rules come amid growing investor interest in precious-metal funds. Gold ETFs attracted inflows of ₹9,077 crore in November, a 161% increase from the previous month",
+      "url": "https://www.livemint.com/money/personal-finance/sebi-tightens-rules-for-gold-etf-vaults-from-january-7-full-insurance-daily-valuation-physical-checks-11797440586670.html",
+      "pub_date": "Wed, 16 Dec 2026 23:14:07 +0530",
+      "category": "Mutual Funds",
+      "relevance": "HIGH",
+      "relevance_score": 8,
+      "source_type": "tier1_news",
+      "source_name": "Mint_Money",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 3,
+      "retail_user_impact": 4,
+      "actionability": 8,
+      "engagement_potential": 5,
+      "topic_tags": [
+        "gold",
+        "insurance",
+        "markets",
+        "mutual_funds",
+        "protection"
+      ],
+      "user_segment_tags": [
+        "insurance_holders",
+        "mf_investors"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your mutual fund investments or SIPs",
+      "content_angle": "Educational explainer on this mutual funds development",
+      "affected_segments": [
+        "MF investors",
+        "SIP holders"
+      ],
+      "engagement_score": 5,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "verify",
+      "action_deadline": "",
+      "cluster_id": "86ed9a75",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "portfolio_review",
+      "date_parsed": true,
+      "matched_keywords": [
+        "insurance",
+        "sebi",
+        "etf"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 647,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Annuity deposit schemes compared: Minimum investment, tenure and monthly payout options explained",
+      "summary": "Punjab National Bank launched an annuity deposit scheme offering a fixed monthly income against a lump sum, joining similar offerings from State Bank of India and Federal Bank.",
+      "url": "https://www.cnbctv18.com/personal-finance/annuity-deposit-schemes-compared-minimum-investment-tenure-and-monthly-payout-options-explained-20055706.htm",
+      "pub_date": "Wed, 16 Dec 2026 16:29:38 +0530",
+      "category": "Pension & NPS",
+      "relevance": "HIGH",
+      "relevance_score": 7,
+      "source_type": "tier1_news",
+      "source_name": "CNBCTV18_PF",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 0,
+      "actionability": 6,
+      "engagement_potential": 5,
+      "topic_tags": [
+        "macro",
+        "pension"
+      ],
+      "user_segment_tags": [
+        "retirees"
+      ],
+      "content_tags": [
+        "explainer",
+        "comparison"
+      ],
+      "user_impact": "May affect your NPS contributions, withdrawals, or pension planning",
+      "content_angle": "Educational explainer on this pension & nps development",
+      "affected_segments": [
+        "NPS subscribers",
+        "retirees",
+        "salaried"
+      ],
+      "engagement_score": 5,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "evergreen",
+      "evergreen_or_breaking": "evergreen",
+      "action_type": "switch",
+      "action_deadline": "",
+      "cluster_id": "c8f84c88",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "portfolio_review",
+      "date_parsed": true,
+      "matched_keywords": [
+        "annuity",
+        "options"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 591,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "US bond market is flashing a weaker recession warning: Should the global economy be concerned? | Explained",
+      "summary": "The US Treasury yield curve has flattened sharply, reviving concerns about a possible economic slowdown. However, questions over its predictive reliability, changing market dynamics and resilient economic indicators suggest a US recession is not imminent.&nbsp;",
+      "url": "https://www.livemint.com/economy/us-bond-market-is-flashing-a-weaker-recession-warning-should-the-global-economy-be-concerned-explained-11797435710923.html",
+      "pub_date": "Wed, 16 Dec 2026 22:24:56 +0530",
+      "category": "Macro & Economy",
+      "relevance": "HIGH",
+      "relevance_score": 6,
+      "source_type": "tier1_news",
+      "source_name": "Mint_Economy",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 0,
+      "retail_user_impact": 0,
+      "actionability": 0,
+      "engagement_potential": 5,
+      "topic_tags": [
+        "macro",
+        "rates"
+      ],
+      "user_segment_tags": [
+        "all_investors"
+      ],
+      "content_tags": [
+        "explainer"
+      ],
+      "user_impact": "Broader economic signal that may affect your portfolio",
+      "content_angle": "Trust-building: How to protect yourself",
+      "affected_segments": [
+        "all investors"
+      ],
+      "engagement_score": 5,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "breaking",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "197071f9",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "recession",
+        "slowdown"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 663,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Oil prices rise as tanker attacks in West Asia revive supply concerns",
+      "summary": "Brent futures climbed 50 cents, or 0.6%,to $86.68 a barrel by 0103 GMT, ‌while US West Texas Intermediate futures rose 57 cents, or 0.7%, to $78.91",
+      "url": "https://www.business-standard.com/markets/commodities/oil-prices-rise-as-tanker-attacks-in-west-asia-revive-supply-concerns-126121700090_1.html",
+      "pub_date": "Thu, 17 Dec 2026 07:58:54 +0530",
+      "category": "Regulatory Update",
+      "relevance": "HIGH",
+      "relevance_score": 6,
+      "source_type": "tier1_news",
+      "source_name": "BusinessStandard_Markets",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 0,
+      "actionability": 6,
+      "engagement_potential": 5,
+      "topic_tags": [
+        "gold",
+        "mutual_funds"
+      ],
+      "user_segment_tags": [
+        "all_investors"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "Regulatory development relevant to your finances",
+      "content_angle": "Educational explainer on this regulatory update development",
+      "affected_segments": [
+        "all investors"
+      ],
+      "engagement_score": 5,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "verify",
+      "action_deadline": "",
+      "cluster_id": "818ab726",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "futures",
+        "oil price"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 316,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "PSU Banks Crash 3.6%: Buying Opportunity Amid Correction? Why Sharad Avasthi Pick This Bank",
+      "summary": "PSU bank stocks have come under sharp selling pressure, with the banking index falling 3.6% amid concerns over pension liabilities and drought-related loan stress in states including Maharashtra, Karnataka and Rajasthan. But is this correction a temporary sentiment-driven setback or a sign of deeper trouble? Sharad Avasthi, Head of Research (PCG), SMIFS, explains why the long-term growth outlook for public sector banks remains intact, assesses the impact of rising liabilities and agricultural lo",
+      "url": "https://www.businesstoday.in/bt-tv/market-today/video/psu-banks-crash-3-6-buying-opportunity-amid-correction-why-sharad-avasthi-pick-this-bank-573777-2026-12-16?utm_source=rssfeed",
+      "pub_date": "2026-12-16T18:02:25+05:30",
+      "category": "Pension & NPS",
+      "relevance": "HIGH",
+      "relevance_score": 6,
+      "source_type": "tier2_news",
+      "source_name": "BusinessToday",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 2,
+      "retail_user_impact": 2,
+      "actionability": 3,
+      "engagement_potential": 5,
+      "topic_tags": [
+        "credit",
+        "mutual_funds",
+        "pension"
+      ],
+      "user_segment_tags": [
+        "borrowers",
+        "mf_investors",
+        "retirees",
+        "stock_traders"
+      ],
+      "content_tags": [
+        "reaction"
+      ],
+      "user_impact": "May affect your NPS contributions, withdrawals, or pension planning",
+      "content_angle": "Calm-down content: What to do (and not do) right now",
+      "affected_segments": [
+        "NPS subscribers",
+        "retirees",
+        "salaried"
+      ],
+      "engagement_score": 5,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "review",
+      "action_deadline": "",
+      "cluster_id": "f9e6300d",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "risk_education",
+      "date_parsed": true,
+      "matched_keywords": [
+        "loan",
+        "pension"
+      ],
+      "fulltext_status": "paywalled",
+      "word_count": 100,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "India's Global Trade Push: What Do Deals With US, Canada And EU Mean For India's Economy?",
+      "summary": "On Business Today Television, Shailendra Bhatnagar decodes the landmark India-US interim trade deal and its impact on exports, markets, and the rupee with an expert panel. FIEO DG & CEO DR. Ajay Sahai explains how the 17% US tariff gives Indian exporters - across textiles, pharma, gems, electronics, and auto parts - a clear edge over China and Vietnam toward the $500 billion trade target by 2030. Deloitte Consulting Economist Rumki Majumdar highlights how trade diversification across the U.S., E",
+      "url": "https://www.businesstoday.in/bt-tv/market-today/video/indias-global-trade-push-what-do-deals-with-us-canada-and-eu-mean-for-indias-economy-573785-2026-12-16?utm_source=rssfeed",
+      "pub_date": "2026-12-16T18:15:02+05:30",
+      "category": "Macro & Economy",
+      "relevance": "HIGH",
+      "relevance_score": 5,
+      "source_type": "tier2_news",
+      "source_name": "BusinessToday",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 2,
+      "retail_user_impact": 0,
+      "actionability": 6,
+      "engagement_potential": 4,
+      "topic_tags": [
+        "macro"
+      ],
+      "user_segment_tags": [
+        "all_investors"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "Broader economic signal that may affect your portfolio",
+      "content_angle": "Educational explainer on this macro & economy development",
+      "affected_segments": [
+        "all investors"
+      ],
+      "engagement_score": 4,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "verify",
+      "action_deadline": "",
+      "cluster_id": "3a675410",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "rupee",
+        "tariff"
+      ],
+      "fulltext_status": "paywalled",
+      "word_count": 121,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "India is world's costliest market for index futures trading; costs 265 times US, 12 times China: Report",
+      "summary": "Higher costs aim to curb excessive trading but risk making India less attractive to low-margin trading firms.",
+      "url": "https://www.livemint.com/market/stock-market-news/india-is-worlds-costliest-market-for-index-futures-trading-costs-265-times-us-12-times-china-report-11797416324752.html",
+      "pub_date": "Wed, 16 Dec 2026 16:17:14 +0530",
+      "category": "Capital Markets",
+      "relevance": "HIGH",
+      "relevance_score": 12,
+      "source_type": "tier1_news",
+      "source_name": "Mint_Market",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 2,
+      "retail_user_impact": 0,
+      "actionability": 6,
+      "engagement_potential": 3,
+      "topic_tags": [
+        "credit",
+        "markets",
+        "tax"
+      ],
+      "user_segment_tags": [
+        "borrowers",
+        "stock_traders",
+        "taxpayers"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect stock market trading rules or your equity investments",
+      "content_angle": "Impact analysis: How this rate change affects your money",
+      "affected_segments": [
+        "stock traders",
+        "equity investors"
+      ],
+      "engagement_score": 3,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "switch",
+      "action_deadline": "",
+      "cluster_id": "34b73235",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "risk_education",
+      "date_parsed": true,
+      "matched_keywords": [
+        "margin",
+        "margin trading",
+        "futures",
+        "trading"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 811,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "What, me worry? Sovereign gold bond buyers sit pretty as gold cools",
+      "summary": "Gold prices have crashed, jewellery auction notices are out, and ETFs are bleeding. Why are India's sovereign gold bond investors still smiling?",
+      "url": "https://www.livemint.com/market/commodities/sovereign-gold-bond-etf-gold-prices-today-11797415807054.html",
+      "pub_date": "Thu, 17 Dec 2026 06:30:45 +0530",
+      "category": "Mutual Funds",
+      "relevance": "HIGH",
+      "relevance_score": 11,
+      "source_type": "tier1_news",
+      "source_name": "Mint_Market",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 2,
+      "actionability": 6,
+      "engagement_potential": 3,
+      "topic_tags": [
+        "deposits",
+        "gold",
+        "macro",
+        "mutual_funds",
+        "tax"
+      ],
+      "user_segment_tags": [
+        "mf_investors",
+        "taxpayers"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your mutual fund investments or SIPs",
+      "content_angle": "Educational explainer on this mutual funds development",
+      "affected_segments": [
+        "MF investors",
+        "SIP holders"
+      ],
+      "engagement_score": 3,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "file",
+      "action_deadline": "",
+      "cluster_id": "d9a41bec",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "risk_education",
+      "date_parsed": true,
+      "matched_keywords": [
+        "gold bond",
+        "etf",
+        "sovereign gold bond"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 766,
+      "fulltext_keywords": [
+        "capital gains"
+      ]
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Annual insurance review: Plug gaps in your family's term and health cover",
+      "summary": "Review term and health insurance regularly to ensure coverage keeps pace with changing family needs, financial responsibilities and rising medical costs.",
+      "url": "https://www.business-standard.com/finance/personal-finance/annual-insurance-review-plug-gaps-in-your-family-s-term-and-health-cover-126121601639_1.html",
+      "pub_date": "Wed, 16 Dec 2026 22:46:47 +0530",
+      "category": "Insurance",
+      "relevance": "HIGH",
+      "relevance_score": 11,
+      "source_type": "tier1_news",
+      "source_name": "BusinessStandard_Finance",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 4,
+      "actionability": 6,
+      "engagement_potential": 3,
+      "topic_tags": [
+        "credit",
+        "insurance",
+        "real_estate"
+      ],
+      "user_segment_tags": [
+        "borrowers",
+        "families",
+        "insurance_holders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your insurance premiums, claims, or policy terms",
+      "content_angle": "Educational explainer on this insurance development",
+      "affected_segments": [
+        "insurance holders",
+        "health insurance buyers"
+      ],
+      "engagement_score": 3,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "review",
+      "action_deadline": "",
+      "cluster_id": "c3929388",
+      "also_covered_by": [
+        "BusinessStandard_PF",
+        "Cafemutual"
+      ],
+      "source_tier": "tier1_news",
+      "nw_angle": "family_finance",
+      "date_parsed": true,
+      "matched_keywords": [
+        "insurance",
+        "health insurance",
+        "health cover"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 668,
+      "fulltext_keywords": [
+        "nominee"
+      ]
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Stock market outlook today, 17 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+      "summary": "Stock market prediction for Thursday, 17 December, 2026: The Indian stock market is expected to open on a negative note with GIFT Nifty down 45 points.",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-17-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cu-11797468273993.html",
+      "pub_date": "Thu, 17 Dec 2026 06:50:49 +0530",
+      "category": "Capital Markets",
+      "relevance": "HIGH",
+      "relevance_score": 8,
+      "source_type": "tier1_news",
+      "source_name": "Mint_Market",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 0,
+      "retail_user_impact": 0,
+      "actionability": 0,
+      "engagement_potential": 3,
+      "topic_tags": [
+        "credit",
+        "markets"
+      ],
+      "user_segment_tags": [
+        "borrowers",
+        "stock_traders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect stock market trading rules or your equity investments",
+      "content_angle": "Educational explainer on this capital markets development",
+      "affected_segments": [
+        "stock traders",
+        "equity investors"
+      ],
+      "engagement_score": 3,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "developing",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "cd310858",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "s&p",
+        "nasdaq",
+        "stock market"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 1018,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Day Trading Guide for December 17, 2026: Intraday supports, resistances for Nifty 50 stocks",
+      "summary": "Day Trading Guide gives you the key intraday supports and resistances to watch out for on the Nifty Futures and other widely traded stocks such as Reliance Industries, Infosys, HDFC Bank, TCS, SBI",
+      "url": "https://www.thehindubusinessline.com/portfolio/day-trading-guide/day-trading-guide-for-december-17/article71822628.ece",
+      "pub_date": "Wed, 16 Dec 2026 18:23:42 +0530",
+      "category": "Mutual Funds",
+      "relevance": "HIGH",
+      "relevance_score": 8,
+      "source_type": "tier1_news",
+      "source_name": "BusinessLine_Portfolio",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 0,
+      "retail_user_impact": 0,
+      "actionability": 0,
+      "engagement_potential": 3,
+      "topic_tags": [
+        "markets",
+        "mutual_funds"
+      ],
+      "user_segment_tags": [
+        "hni",
+        "mf_investors",
+        "stock_traders"
+      ],
+      "content_tags": [
+        "explainer"
+      ],
+      "user_impact": "May affect your mutual fund investments or SIPs",
+      "content_angle": "Educational explainer on this mutual funds development",
+      "affected_segments": [
+        "MF investors",
+        "SIP holders"
+      ],
+      "engagement_score": 3,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "evergreen",
+      "evergreen_or_breaking": "evergreen",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "06311725",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "futures",
+        "intraday",
+        "trading"
+      ],
+      "fulltext_status": "paywalled",
+      "word_count": 341,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "IRDAI",
+      "title": "IRDAI chief calls for stronger regional cooperation, resilient insurance markets at AFIR conference",
+      "summary": "Ajay Seth, Chairman of the Insurance Regulatory and Development Authority of India He highlighted the experiences shared by Australia and Indonesia on private health insurance and affordability, and by Japan, Singapore and Hong Kong on customer-oriented business conduct. He also referred to the US perspective on market conduct supervision and the Asian Development Bank’s insights […] The post IRDAI chief calls for stronger regional cooperation, resilient insurance markets at AFIR conference firs",
+      "url": "https://asiainsurancepost.com/archives/87074",
+      "pub_date": "Wed, 16 Dec 2026 19:56:34 +0000",
+      "category": "Insurance",
+      "relevance": "HIGH",
+      "relevance_score": 8,
+      "source_type": "tier2_news",
+      "source_name": "AsiaInsurancePost",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 1,
+      "retail_user_impact": 2,
+      "actionability": 3,
+      "engagement_potential": 3,
+      "topic_tags": [
+        "insurance"
+      ],
+      "user_segment_tags": [
+        "insurance_holders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your insurance premiums, claims, or policy terms",
+      "content_angle": "Educational explainer on this insurance development",
+      "affected_segments": [
+        "insurance holders",
+        "health insurance buyers"
+      ],
+      "engagement_score": 3,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "b4d77da9",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "insurance",
+        "irdai",
+        "health insurance"
+      ],
+      "fulltext_status": "feed",
+      "word_count": 677,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "SEBI",
+      "title": "Sebi bars market entities from associating with IPO grey market platforms",
+      "summary": "The regulator advised entities against directly and indirectly associating with third-party platforms that publish grey market premiums",
+      "url": "https://www.business-standard.com/markets/ipo/sebi-bars-market-entities-from-associating-with-ipo-grey-market-platforms-126121601255_1.html",
+      "pub_date": "Wed, 16 Dec 2026 19:40:29 +0530",
+      "category": "Insurance",
+      "relevance": "HIGH",
+      "relevance_score": 6,
+      "source_type": "tier1_news",
+      "source_name": "BusinessStandard_Markets",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 1,
+      "retail_user_impact": 2,
+      "actionability": 6,
+      "engagement_potential": 3,
+      "topic_tags": [
+        "credit",
+        "insurance",
+        "markets",
+        "mutual_funds"
+      ],
+      "user_segment_tags": [
+        "borrowers",
+        "insurance_holders",
+        "mf_investors",
+        "stock_traders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your insurance premiums, claims, or policy terms",
+      "content_angle": "Educational explainer on this insurance development",
+      "affected_segments": [
+        "insurance holders",
+        "health insurance buyers"
+      ],
+      "engagement_score": 3,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "file",
+      "action_deadline": "",
+      "cluster_id": "f48ecf2f",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "sebi",
+        "premium"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 129,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "RBI",
+      "title": "Nexus Select Trust secures ₹1,080 cr loan from domestic bank for 15 years",
+      "summary": "Nexus Select Trust becomes the first Indian Reit to secure financing directly at the trust level under the RBI's new lending framework, aimed at diversifying borrowings.",
+      "url": "https://www.business-standard.com/finance/news/nexus-select-trust-secures-1-080-cr-loan-from-domestic-bank-for-15-years-126121601384_1.html",
+      "pub_date": "Wed, 16 Dec 2026 20:43:17 +0530",
+      "category": "Credit & Lending",
+      "relevance": "HIGH",
+      "relevance_score": 6,
+      "source_type": "tier1_news",
+      "source_name": "BusinessStandard_Finance",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 1,
+      "retail_user_impact": 2,
+      "actionability": 6,
+      "engagement_potential": 3,
+      "topic_tags": [
+        "credit",
+        "markets",
+        "real_estate"
+      ],
+      "user_segment_tags": [
+        "borrowers"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your loan eligibility, credit score, or EMIs",
+      "content_angle": "Educational explainer on this credit & lending development",
+      "affected_segments": [
+        "borrowers",
+        "credit card users"
+      ],
+      "engagement_score": 3,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "evergreen",
+      "evergreen_or_breaking": "evergreen",
+      "action_type": "switch",
+      "action_deadline": "",
+      "cluster_id": "331db518",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "loan",
+        "reit"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 327,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Multi-asset allocation mutual funds: How gold, debt and equity shape returns amid interest rate volatility; top schemes",
+      "summary": "Multi-asset allocation mutual funds: How gold, debt and equity shape returns amid interest rate volatility; top schemes Cafemutual",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUEFURk00RVFPNnJSczEta0xmSjhxMFpWSVk0NFJuX2VSZ19OUndoU3F6a0VKR040RUhycHpRaEtBQUdfSUt4X3dnUmIyeGlvRURUYWNQLW5XbHNESl9XVlJRaDd5cmtJNU5qRFp1bkQ2N2tBQ0FFbnRxeGJCMkJFQ3I4WkU5aUVKNWh2UC1RQ0tNNHRndVUzV1psMWNkZ2lJRlZvbFoxWU02N0wzcFVQZUFNR2VZWlhnTUpvSk5RcThsU1pma0FJVC1mOFhKVTZLNzh3ZURqYmUxczN4bGxaVnpTZHVWNmRFcUlKdUZNZkNIU3c?oc=5",
+      "pub_date": "Thu, 17 Dec 2026 02:36:08 GMT",
+      "category": "Mutual Funds",
+      "relevance": "HIGH",
+      "relevance_score": 6,
+      "source_type": "tier2_news",
+      "source_name": "Cafemutual",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 2,
+      "actionability": 3,
+      "engagement_potential": 3,
+      "topic_tags": [
+        "mutual_funds",
+        "markets",
+        "gold"
+      ],
+      "user_segment_tags": [
+        "mf_investors"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your mutual fund investments or SIPs",
+      "content_angle": "Educational explainer on this mutual funds development",
+      "affected_segments": [
+        "MF investors",
+        "SIP holders"
+      ],
+      "engagement_score": 3,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "file",
+      "action_deadline": "",
+      "cluster_id": "32fd7066",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "risk_education",
+      "date_parsed": true,
+      "matched_keywords": [
+        "volatility",
+        "mutual fund"
+      ],
+      "fulltext_status": "",
+      "word_count": 0,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Finance panel adopts VDA report; legalisation at present ‘wrong step’, says committee chief Bhartruhari Mahtab",
+      "summary": "Bhartruhari Mahtab, chairperson,Parliamentary Standing Committee on Finance The committee also discussed issues concerning the health insurance sector, including exorbitant medical bills charged by private hospitals, reimbursement of claims and the need for better coordination between health regulators and insurance companies. New Delhi: The Parliamentary Standing Committee on Finance has adopted its draft report on Virtual […] The post Finance panel adopts VDA report; legalisation at present ‘w",
+      "url": "https://asiainsurancepost.com/archives/87065",
+      "pub_date": "Wed, 16 Dec 2026 13:45:53 +0000",
+      "category": "Insurance",
+      "relevance": "HIGH",
+      "relevance_score": 6,
+      "source_type": "tier2_news",
+      "source_name": "AsiaInsurancePost",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 2,
+      "actionability": 6,
+      "engagement_potential": 3,
+      "topic_tags": [
+        "insurance"
+      ],
+      "user_segment_tags": [
+        "insurance_holders"
+      ],
+      "content_tags": [
+        "comparison"
+      ],
+      "user_impact": "May affect your insurance premiums, claims, or policy terms",
+      "content_angle": "Impact analysis: How this rate change affects your money",
+      "affected_segments": [
+        "insurance holders",
+        "health insurance buyers"
+      ],
+      "engagement_score": 3,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "push_notification"
+      ],
+      "story_maturity": "developing",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "switch",
+      "action_deadline": "",
+      "cluster_id": "e4fc6886",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "insurance",
+        "health insurance"
+      ],
+      "fulltext_status": "feed",
+      "word_count": 459,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "HDFC Bank, SBI emerge as top mutual fund value gainers in November; Bajaj Auto, ONGC lag | Check full list",
+      "summary": "Banking stocks led mutual funds’ portfolio value gains in November 2026, with HDFC Bank, ICICI Bank and SBI among the biggest contributors. APL Apollo Tubes and Bajaj Auto were among the steepest decliners. Industry AUM rose 6.6% to ₹88.9 lakh crore, while net equity inflows fell to a 42-month low",
+      "url": "https://www.livemint.com/market/stock-market-news/hdfc-bank-sbi-emerge-as-top-mutual-fund-value-gainers-in-november-bajaj-auto-ongc-lag-check-full-list-11797415544442.html",
+      "pub_date": "Wed, 16 Dec 2026 16:29:46 +0530",
+      "category": "Mutual Funds",
+      "relevance": "HIGH",
+      "relevance_score": 5,
+      "source_type": "tier1_news",
+      "source_name": "Mint_Market",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 2,
+      "actionability": 6,
+      "engagement_potential": 2,
+      "topic_tags": [
+        "markets",
+        "mutual_funds"
+      ],
+      "user_segment_tags": [
+        "mf_investors",
+        "stock_traders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your mutual fund investments or SIPs",
+      "content_angle": "Educational explainer on this mutual funds development",
+      "affected_segments": [
+        "MF investors",
+        "SIP holders"
+      ],
+      "engagement_score": 2,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "verify",
+      "action_deadline": "",
+      "cluster_id": "8d152e43",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "portfolio_review",
+      "date_parsed": true,
+      "matched_keywords": [
+        "mutual fund"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 784,
+      "fulltext_keywords": [
+        "mutual funds"
+      ]
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Stocks To Buy Or Sell: Three Top Picks By Jay Thakkar of ICICI Securities",
+      "summary": "Jay Thakkar recommends buying Lupin, HDFC Life Insurance Company and Max Financial Services shares for short-term trading. Here are the trading strategies:",
+      "url": "https://www.ndtvprofit.com/markets/stocks-to-buy-or-sell-three-top-picks-by-jay-thakkar-of-icici-securities-12475690#publisher=newsstand",
+      "pub_date": "Thu, 17 Dec 2026 07:50:29 +0530",
+      "category": "Insurance",
+      "relevance": "HIGH",
+      "relevance_score": 5,
+      "source_type": "tier2_news",
+      "source_name": "NDTV_Business",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 0,
+      "retail_user_impact": 2,
+      "actionability": 3,
+      "engagement_potential": 2,
+      "topic_tags": [
+        "insurance",
+        "credit",
+        "markets"
+      ],
+      "user_segment_tags": [
+        "stock_traders",
+        "insurance_holders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your insurance premiums, claims, or policy terms",
+      "content_angle": "Educational explainer on this insurance development",
+      "affected_segments": [
+        "insurance holders",
+        "health insurance buyers"
+      ],
+      "engagement_score": 2,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "b65d0237",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "insurance",
+        "trading"
+      ],
+      "fulltext_status": "blocked",
+      "word_count": 0,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "India's changing wallet: 7 numbers that reveal how Indians are spending, borrowing and paying",
+      "summary": "From groceries, rent and education accounting for 66% of essential household spending to personal loan sourcing rising 32%, India's financial habits are evolving. Here are seven numbers that capture how Indians spent, borrowed and paid in 2026.",
+      "url": "https://www.businesstoday.in/personal-finance/story/indias-changing-wallet-7-numbers-that-reveal-how-indians-are-spending-borrowing-and-paying-573782-2026-12-17?utm_source=rssfeed",
+      "pub_date": "2026-12-17T05:00:08+05:30",
+      "category": "Credit & Lending",
+      "relevance": "HIGH",
+      "relevance_score": 5,
+      "source_type": "tier2_news",
+      "source_name": "BusinessToday",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 2,
+      "actionability": 5,
+      "engagement_potential": 2,
+      "topic_tags": [
+        "credit",
+        "macro"
+      ],
+      "user_segment_tags": [
+        "borrowers",
+        "taxpayers"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your loan eligibility, credit score, or EMIs",
+      "content_angle": "Educational explainer on this credit & lending development",
+      "affected_segments": [
+        "borrowers",
+        "credit card users"
+      ],
+      "engagement_score": 2,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "switch",
+      "action_deadline": "",
+      "cluster_id": "01537b49",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "loan",
+        "personal loan"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 572,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "SEBI",
+      "title": "Sebi cracks down on IPO grey market premiums, asks regulated entities to stop publishing GMP data",
+      "summary": "Sebi has asked stock exchanges and registered intermediaries to stop publishing IPO grey market premiums, citing concerns over misleading expectations of listing gains. The advisory also restricts regulated entities from associating with third-party platforms disseminating such information.",
+      "url": "https://www.businesstoday.in/markets/ipo-corner/story/sebi-cracks-down-on-ipo-grey-market-premiums-asks-regulated-entities-to-stop-publishing-gmp-data-573842-2026-12-16?utm_source=rssfeed",
+      "pub_date": "2026-12-16T20:26:18+05:30",
+      "category": "Mutual Funds",
+      "relevance": "HIGH",
+      "relevance_score": 5,
+      "source_type": "tier2_news",
+      "source_name": "BusinessToday",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 1,
+      "retail_user_impact": 2,
+      "actionability": 8,
+      "engagement_potential": 2,
+      "topic_tags": [
+        "credit",
+        "insurance",
+        "markets",
+        "mutual_funds"
+      ],
+      "user_segment_tags": [
+        "borrowers",
+        "insurance_holders",
+        "mf_investors",
+        "stock_traders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your mutual fund investments or SIPs",
+      "content_angle": "Educational explainer on this mutual funds development",
+      "affected_segments": [
+        "MF investors",
+        "SIP holders"
+      ],
+      "engagement_score": 2,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "update",
+      "action_deadline": "",
+      "cluster_id": "f333dcac",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "sebi",
+        "premium"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 402,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "IRDAI",
+      "title": "IRDAI allows Prudential to be reclassified as investor in ICICI Life",
+      "summary": "As per the conditions stipulated by the regulator, Prudential Corporation Holdings will have to bring down its shareholding in the insurance company to below 14 per cent within 12 months and below 10 per cent within 18 months from the date of issuance of the approval letter. New Delhi: Insurance regulator Irdai has approved the […] The post IRDAI allows Prudential to be reclassified as investor in ICICI Life first appeared on Asia Insurance Post .",
+      "url": "https://asiainsurancepost.com/archives/87063",
+      "pub_date": "Wed, 16 Dec 2026 12:54:51 +0000",
+      "category": "Insurance",
+      "relevance": "HIGH",
+      "relevance_score": 5,
+      "source_type": "tier2_news",
+      "source_name": "AsiaInsurancePost",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 1,
+      "retail_user_impact": 4,
+      "actionability": 8,
+      "engagement_potential": 2,
+      "topic_tags": [
+        "insurance"
+      ],
+      "user_segment_tags": [
+        "insurance_holders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your insurance premiums, claims, or policy terms",
+      "content_angle": "Educational explainer on this insurance development",
+      "affected_segments": [
+        "insurance holders",
+        "health insurance buyers"
+      ],
+      "engagement_score": 2,
+      "urgency": "this_week",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "file",
+      "action_deadline": "",
+      "cluster_id": "369a14ef",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "insurance",
+        "irdai"
+      ],
+      "fulltext_status": "feed",
+      "word_count": 323,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "SEBI",
+      "title": "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related...",
+      "summary": "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments",
+      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
+      "pub_date": "Dec 16, 2026",
+      "category": "Regulatory Update",
+      "relevance": "MEDIUM",
+      "relevance_score": 2,
+      "source_type": "official",
+      "source_name": "SEBI_Circulars",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 3,
+      "retail_user_impact": 0,
+      "actionability": 0,
+      "engagement_potential": 3,
+      "topic_tags": [
+        "gold"
+      ],
+      "user_segment_tags": [
+        "all_investors"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "Regulatory development relevant to your finances",
+      "content_angle": "Educational explainer on this regulatory update development",
+      "affected_segments": [
+        "all investors"
+      ],
+      "engagement_score": 3,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "9d109523",
+      "also_covered_by": [],
+      "source_tier": "official",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [],
+      "fulltext_status": "",
+      "word_count": 0,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "IRDAI",
+      "title": "प्रेस विज्ञप्ति / Press Release",
+      "summary": "प्रेस विज्ञप्ति / Press Release",
+      "url": "https://irdai.gov.in/document-detail?documentId=10145477",
+      "pub_date": "16-12-2026",
+      "category": "Regulatory Update",
+      "relevance": "MEDIUM",
+      "relevance_score": 2,
+      "source_type": "official",
+      "source_name": "IRDAI_PressReleases",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 3,
+      "retail_user_impact": 0,
+      "actionability": 0,
+      "engagement_potential": 3,
+      "topic_tags": [],
+      "user_segment_tags": [
+        "all_investors"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "Regulatory development relevant to your finances",
+      "content_angle": "Educational explainer on this regulatory update development",
+      "affected_segments": [
+        "all investors"
+      ],
+      "engagement_score": 3,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "1d56be45",
+      "also_covered_by": [],
+      "source_tier": "official",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [],
+      "fulltext_status": "",
+      "word_count": 0,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "IRDAI",
+      "title": "नई निजी कारों और दुपहिया वाहनों के लिए बीमा वाहन के बीटा प्रारंभ के साथ बीमा सुगम बीमा लेनदेन प्रारंभ करता है / Bima Sugam Commences Insurance Tran...",
+      "summary": "नई निजी कारों और दुपहिया वाहनों के लिए बीमा वाहन के बीटा प्रारंभ के साथ बीमा सुगम बीमा लेनदेन प्रारंभ करता है / Bima Sugam Commences Insurance Transactions with the Beta Launch of Bima Vahan for New Private Cars and Two-Wheelers",
+      "url": "https://irdai.gov.in/press-releases/-/document_library/TEkaJIufHX2N/view_file/10139400?_com_liferay_document_library_web_portlet_DLPortlet_INSTANCE_TEkaJIufHX2N_redirect=https%3A%2F%2Firdai.gov.in%2Fpress-releases%3Fp_p_id%3Dcom_liferay_document_library_web_portlet_DLPortlet_INSTANCE_TEkaJIufHX2N%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview",
+      "pub_date": "first seen 2026-12-17",
+      "category": "Insurance",
+      "relevance": "MEDIUM",
+      "relevance_score": 4,
+      "source_type": "official",
+      "source_name": "IRDAI_PressReleases",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 5,
+      "retail_user_impact": 2,
+      "actionability": 0,
+      "engagement_potential": 2,
+      "topic_tags": [
+        "insurance"
+      ],
+      "user_segment_tags": [
+        "insurance_holders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your insurance premiums, claims, or policy terms",
+      "content_angle": "Educational explainer on this insurance development",
+      "affected_segments": [
+        "insurance holders",
+        "health insurance buyers"
+      ],
+      "engagement_score": 2,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "e3f8ade7",
+      "also_covered_by": [],
+      "source_tier": "official",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "insurance"
+      ],
+      "fulltext_status": "",
+      "word_count": 0,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "IRDAI",
+      "title": "Press Release - Second day - 21st Annual Meeting and Conference of the Asian Forum of Insurance Regulators (AFIR)",
+      "summary": "Press Release - Second day - 21st Annual Meeting and Conference of the Asian Forum of Insurance Regulators (AFIR)",
+      "url": "https://irdai.gov.in/press-releases/-/document_library/TEkaJIufHX2N/view_file/10145477?_com_liferay_document_library_web_portlet_DLPortlet_INSTANCE_TEkaJIufHX2N_redirect=https%3A%2F%2Firdai.gov.in%2Fpress-releases%3Fp_p_id%3Dcom_liferay_document_library_web_portlet_DLPortlet_INSTANCE_TEkaJIufHX2N%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview",
+      "pub_date": "first seen 2026-12-17",
+      "category": "Insurance",
+      "relevance": "MEDIUM",
+      "relevance_score": 4,
+      "source_type": "official",
+      "source_name": "IRDAI_PressReleases",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 3,
+      "retail_user_impact": 2,
+      "actionability": 0,
+      "engagement_potential": 2,
+      "topic_tags": [
+        "insurance"
+      ],
+      "user_segment_tags": [
+        "insurance_holders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your insurance premiums, claims, or policy terms",
+      "content_angle": "Educational explainer on this insurance development",
+      "affected_segments": [
+        "insurance holders",
+        "health insurance buyers"
+      ],
+      "engagement_score": 2,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "b1a0c997",
+      "also_covered_by": [],
+      "source_tier": "official",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "insurance"
+      ],
+      "fulltext_status": "",
+      "word_count": 0,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "NSE",
+      "title": "Transfer of trading in securities of Arcotech Limited (Symbol - \"ARCOTECH\") from \"BE\" series to \"EQ\" series",
+      "summary": "Transfer of trading in securities of Arcotech Limited (Symbol - \"ARCOTECH\") from \"BE\" series to  \"EQ\" series",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML78022.pdf",
+      "pub_date": "Wed, 16 Dec 2026 00:00:00 +0530",
+      "category": "Capital Markets",
+      "relevance": "MEDIUM",
+      "relevance_score": 4,
+      "source_type": "official",
+      "source_name": "NSE_Circulars",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 3,
+      "retail_user_impact": 0,
+      "actionability": 0,
+      "engagement_potential": 2,
+      "topic_tags": [
+        "markets"
+      ],
+      "user_segment_tags": [
+        "stock_traders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect stock market trading rules or your equity investments",
+      "content_angle": "Educational explainer on this capital markets development",
+      "affected_segments": [
+        "stock traders",
+        "equity investors"
+      ],
+      "engagement_score": 2,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "0dcb1ae6",
+      "also_covered_by": [],
+      "source_tier": "official",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "trading"
+      ],
+      "fulltext_status": "",
+      "word_count": 0,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "NSE",
+      "title": "Listing of Treasury Bills (T-bills) and State Development Loans (SDLs) on capital market segment",
+      "summary": "Listing of Treasury Bills (T-bills) and State Development Loans (SDLs) on capital market segment",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML78013.pdf",
+      "pub_date": "Wed, 16 Dec 2026 00:00:00 +0530",
+      "category": "Credit & Lending",
+      "relevance": "MEDIUM",
+      "relevance_score": 4,
+      "source_type": "official",
+      "source_name": "NSE_Circulars",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 3,
+      "retail_user_impact": 2,
+      "actionability": 0,
+      "engagement_potential": 2,
+      "topic_tags": [
+        "credit"
+      ],
+      "user_segment_tags": [
+        "borrowers"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your loan eligibility, credit score, or EMIs",
+      "content_angle": "Educational explainer on this credit & lending development",
+      "affected_segments": [
+        "borrowers",
+        "credit card users"
+      ],
+      "engagement_score": 2,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "51a2f0d2",
+      "also_covered_by": [],
+      "source_tier": "official",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "loan"
+      ],
+      "fulltext_status": "",
+      "word_count": 0,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "NSE",
+      "title": "Listing & Trading of Equity Shares pursuant to Bonus Issue of Choice International Limited",
+      "summary": "Listing & Trading of Equity Shares pursuant to Bonus Issue of Choice International Limited",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML77996.pdf",
+      "pub_date": "Wed, 16 Dec 2026 00:00:00 +0530",
+      "category": "Capital Markets",
+      "relevance": "MEDIUM",
+      "relevance_score": 4,
+      "source_type": "official",
+      "source_name": "NSE_Circulars",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 3,
+      "retail_user_impact": 0,
+      "actionability": 0,
+      "engagement_potential": 2,
+      "topic_tags": [
+        "markets"
+      ],
+      "user_segment_tags": [
+        "stock_traders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect stock market trading rules or your equity investments",
+      "content_angle": "Educational explainer on this capital markets development",
+      "affected_segments": [
+        "stock traders",
+        "equity investors"
+      ],
+      "engagement_score": 2,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "f7aab616",
+      "also_covered_by": [],
+      "source_tier": "official",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "trading"
+      ],
+      "fulltext_status": "",
+      "word_count": 0,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "CBDT",
+      "title": "Wife gets Rs 15 lakh cash alimony but pays no income tax, faces tax notice for unexplained money; Why ITAT Indore rules in her favour",
+      "summary": "A schoolteacher in Khandwa won an ITAT Indore appeal after tax officials questioned Rs 15 lakh she deposited during demonetisation. The money came from a one-time alimony payment under her 2016 divorce settlement. The tribunal held that lump-sum maintenance was a capital receipt, not taxable income, and accepted that her father's death plausibly delayed the deposit by two months.",
+      "url": "https://economictimes.indiatimes.com/wealth/tax/wife-gets-rs-15-lakh-cash-alimony-but-pays-no-income-tax-faces-tax-notice-for-unexplained-money-why-itat-indore-rules-in-her-favour/articleshow/136788732.cms",
+      "pub_date": "Wed, 16 Dec 2026 17:23:44 +0530",
+      "category": "Taxation",
+      "relevance": "MEDIUM",
+      "relevance_score": 4,
+      "source_type": "tier1_news",
+      "source_name": "ET_Wealth_Tax",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 4,
+      "actionability": 6,
+      "engagement_potential": 6,
+      "topic_tags": [
+        "mutual_funds",
+        "tax"
+      ],
+      "user_segment_tags": [
+        "mf_investors",
+        "taxpayers"
+      ],
+      "content_tags": [
+        "explainer"
+      ],
+      "user_impact": "May affect your tax liability or filing process",
+      "content_angle": "Educational explainer on this taxation development",
+      "affected_segments": [
+        "taxpayers",
+        "salaried",
+        "equity investors",
+        "HNIs"
+      ],
+      "engagement_score": 6,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "evergreen",
+      "evergreen_or_breaking": "evergreen",
+      "action_type": "file",
+      "action_deadline": "",
+      "cluster_id": "19a0eb70",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "tax_optimization",
+      "date_parsed": true,
+      "matched_keywords": [
+        "income tax"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 1223,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "RBI",
+      "title": "SBI, HDFC Bank hike FD rate on select maturities up to 35 basis points",
+      "summary": "Interest rate on term deposit of 24-36 months has been in raised from 6.55% to 6.90%, an increase of 35 basis points",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/sbi-hdfc-bank-hike-fd-rate-on-select-maturities-up-to-35-basis-points/article71823170.ece",
+      "pub_date": "Wed, 16 Dec 2026 20:00:25 +0530",
+      "category": "Deposits & Savings",
+      "relevance": "MEDIUM",
+      "relevance_score": 4,
+      "source_type": "tier1_news",
+      "source_name": "BusinessLine_Money",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 4,
+      "actionability": 6,
+      "engagement_potential": 6,
+      "topic_tags": [
+        "deposits",
+        "rates"
+      ],
+      "user_segment_tags": [
+        "all_investors"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May impact your FD, PPF, or small savings returns",
+      "content_angle": "Educational explainer on this deposits & savings development",
+      "affected_segments": [
+        "conservative investors",
+        "retirees",
+        "salaried"
+      ],
+      "engagement_score": 6,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "switch",
+      "action_deadline": "",
+      "cluster_id": "1011f323",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "fd rate"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 155,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Types of FD for beginners: Which one should you open online?",
+      "summary": "Understand the different types of fixed deposits, how they work and which FD suits your financial goals, from monthly income after retirement to tax savings.",
+      "url": "https://www.cnbctv18.com/personal-finance/types-of-fd-for-beginners-which-one-should-you-open-online-20055877.htm",
+      "pub_date": "Wed, 16 Dec 2026 19:47:47 +0530",
+      "category": "Pension & NPS",
+      "relevance": "MEDIUM",
+      "relevance_score": 3,
+      "source_type": "tier1_news",
+      "source_name": "CNBCTV18_PF",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 0,
+      "retail_user_impact": 6,
+      "actionability": 3,
+      "engagement_potential": 5,
+      "topic_tags": [
+        "deposits",
+        "pension"
+      ],
+      "user_segment_tags": [
+        "families",
+        "first_time",
+        "insurance_holders",
+        "retirees",
+        "taxpayers"
+      ],
+      "content_tags": [
+        "explainer",
+        "comparison"
+      ],
+      "user_impact": "May affect your NPS contributions, withdrawals, or pension planning",
+      "content_angle": "Educational explainer on this pension & nps development",
+      "affected_segments": [
+        "NPS subscribers",
+        "retirees",
+        "salaried"
+      ],
+      "engagement_score": 5,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "file",
+      "action_deadline": "",
+      "cluster_id": "491e6765",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "tax_optimization",
+      "date_parsed": true,
+      "matched_keywords": [
+        "retirement"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 1084,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Planning your first solo trip abroad? How to budget for forex, payments and emergencies",
+      "summary": "Planning your first international solo trip from India? Learn essential financial tips on budgeting, forex cards, hidden charges, and emergency funds.",
+      "url": "https://www.cnbctv18.com/personal-finance/first-international-solo-trip-how-to-budget-for-forex-payments-tips-20055661.htm",
+      "pub_date": "Wed, 16 Dec 2026 15:28:42 +0530",
+      "category": "Macro & Economy",
+      "relevance": "MEDIUM",
+      "relevance_score": 3,
+      "source_type": "tier1_news",
+      "source_name": "CNBCTV18_PF",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 2,
+      "actionability": 6,
+      "engagement_potential": 5,
+      "topic_tags": [
+        "insurance",
+        "macro"
+      ],
+      "user_segment_tags": [
+        "insurance_holders"
+      ],
+      "content_tags": [
+        "explainer",
+        "reaction"
+      ],
+      "user_impact": "Broader economic signal that may affect your portfolio",
+      "content_angle": "Educational explainer on this macro & economy development",
+      "affected_segments": [
+        "all investors"
+      ],
+      "engagement_score": 5,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "developing",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "file",
+      "action_deadline": "",
+      "cluster_id": "51997627",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "portfolio_review",
+      "date_parsed": true,
+      "matched_keywords": [
+        "budget"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 984,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "CBDT",
+      "title": "Jeweller claims Rs 37.49L cash sales on demonetisation night; why ITAT gave only Rs 5L relief",
+      "summary": "The man claimed that he had sold jewellery worth Rs 37 lakh in just 240 minutes on the day of demonetisation and subsequently approached the bank to deposit the cash proceeds. The Income Tax Assessing Officer did not accept his explanation, treated the amount as unexplained money and sought to tax it at a higher rate.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/a-man-who-runs-a-jewellery-story-inside-5-star-hotel-in-delhi-claimed-rs-37-49-lakh-cash-sales-in-just-240-minutes-on-demonetisation-night-but-tax-department-calls-them-suspicious-seeks-to-tax-at-higher-rate-itat-delhi-grants-only-rs-5-lakh-relief-and-treats-rs-32-49-lakh-as-unexplained-cash/articleshow/136792580.cms",
+      "pub_date": "2026-12-17T07:01:00+05:30",
+      "category": "Taxation",
+      "relevance": "MEDIUM",
+      "relevance_score": 3,
+      "source_type": "tier2_news",
+      "source_name": "TOI_Business",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 4,
+      "actionability": 6,
+      "engagement_potential": 5,
+      "topic_tags": [
+        "gold",
+        "tax"
+      ],
+      "user_segment_tags": [
+        "insurance_holders",
+        "stock_traders",
+        "taxpayers"
+      ],
+      "content_tags": [
+        "explainer"
+      ],
+      "user_impact": "May affect your tax liability or filing process",
+      "content_angle": "Educational explainer on this taxation development",
+      "affected_segments": [
+        "taxpayers",
+        "salaried",
+        "equity investors",
+        "HNIs"
+      ],
+      "engagement_score": 5,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "evergreen",
+      "evergreen_or_breaking": "evergreen",
+      "action_type": "claim",
+      "action_deadline": "",
+      "cluster_id": "0ae4b46b",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "tax_optimization",
+      "date_parsed": true,
+      "matched_keywords": [
+        "income tax"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 909,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "BT Closing Bell: Sensex plunges over 900 pts; factors behind the market crash",
+      "summary": "The weakness in the domestic market today can be attributed to renewed global risk aversion, a sell off in global technology stocks, persistent inflationary concerns, and expectations of monetary tightening by major central banks.",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-plunges-over-900-pts-factors-behind-the-market-crash-573748-2026-12-16?utm_source=rssfeed",
+      "pub_date": "2026-12-16T16:16:46+05:30",
+      "category": "Rates & Monetary Policy",
+      "relevance": "MEDIUM",
+      "relevance_score": 3,
+      "source_type": "tier2_news",
+      "source_name": "BusinessToday",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 2,
+      "retail_user_impact": 2,
+      "actionability": 6,
+      "engagement_potential": 5,
+      "topic_tags": [
+        "markets",
+        "mutual_funds",
+        "rates"
+      ],
+      "user_segment_tags": [
+        "insurance_holders",
+        "mf_investors",
+        "stock_traders"
+      ],
+      "content_tags": [
+        "reaction"
+      ],
+      "user_impact": "May impact your loan EMIs, FD returns, or savings rates",
+      "content_angle": "Calm-down content: What to do (and not do) right now",
+      "affected_segments": [
+        "borrowers",
+        "FD holders",
+        "salaried"
+      ],
+      "engagement_score": 5,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "claim",
+      "action_deadline": "",
+      "cluster_id": "ec560dcf",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "risk_education",
+      "date_parsed": true,
+      "matched_keywords": [
+        "market crash"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 406,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Data Patterns, Godrej Prop shares: Top 2 stocks to buy in near term; check target price, stop loss by Nagaraj Shetti",
+      "summary": "Indian equities fell for a third straight session on concerns about tighter US monetary policy, with the Sensex down 1.09% and Nifty 0.90%. Analysts see Nifty 50 support near 25,500 and resistance around 26,050–26,100, while recommending Data Patterns and Godrej Properties for a 2–3 week horizon.",
+      "url": "https://www.livemint.com/market/stock-market-news/data-patterns-godrej-prop-shares-top-2-stocks-to-buy-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11797422405780.html",
+      "pub_date": "Wed, 16 Dec 2026 17:54:16 +0530",
+      "category": "Rates & Monetary Policy",
+      "relevance": "MEDIUM",
+      "relevance_score": 4,
+      "source_type": "tier1_news",
+      "source_name": "Mint_Market",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 2,
+      "actionability": 6,
+      "engagement_potential": 4,
+      "topic_tags": [
+        "markets",
+        "rates"
+      ],
+      "user_segment_tags": [
+        "hni",
+        "stock_traders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May impact your loan EMIs, FD returns, or savings rates",
+      "content_angle": "Educational explainer on this rates & monetary policy development",
+      "affected_segments": [
+        "borrowers",
+        "FD holders",
+        "salaried"
+      ],
+      "engagement_score": 4,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "push_notification",
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "verify",
+      "action_deadline": "",
+      "cluster_id": "edcba413",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "monetary policy"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 501,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Maharashtra farm relief package, pension liabilities hit PSU bank stocks",
+      "summary": "The Nifty PSU Bank index fell nearly 3.8 per cent as analysts flagged concerns over asset quality, additional pension liabilities, earnings and provisioning requirements.",
+      "url": "https://www.business-standard.com/markets/news/maharashtra-farm-relief-package-pension-liabilities-hit-psu-bank-stocks-126121601293_1.html",
+      "pub_date": "Wed, 16 Dec 2026 20:01:35 +0530",
+      "category": "Pension & NPS",
+      "relevance": "MEDIUM",
+      "relevance_score": 4,
+      "source_type": "tier1_news",
+      "source_name": "BusinessStandard_Markets",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 0,
+      "retail_user_impact": 0,
+      "actionability": 3,
+      "engagement_potential": 4,
+      "topic_tags": [
+        "credit",
+        "markets",
+        "mutual_funds",
+        "pension"
+      ],
+      "user_segment_tags": [
+        "borrowers",
+        "retirees",
+        "stock_traders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your NPS contributions, withdrawals, or pension planning",
+      "content_angle": "Educational explainer on this pension & nps development",
+      "affected_segments": [
+        "NPS subscribers",
+        "retirees",
+        "salaried"
+      ],
+      "engagement_score": 4,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "03ab6261",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "pension"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 644,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "HDFC Bank raises deposit rates by up to 45 bps, follows SBI, ICICI",
+      "summary": "HDFC Bank now offers peak deposit rates of 6.90 per cent to general citizens and 7.50 per cent to senior citizens as competition among banks for funds intensifies",
+      "url": "https://www.business-standard.com/finance/news/hdfc-bank-raises-deposit-rates-by-up-to-45-bps-follows-sbi-icici-126121601223_1.html",
+      "pub_date": "Wed, 16 Dec 2026 19:23:21 +0530",
+      "category": "Deposits & Savings",
+      "relevance": "MEDIUM",
+      "relevance_score": 4,
+      "source_type": "tier1_news",
+      "source_name": "BusinessStandard_Finance",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 4,
+      "actionability": 6,
+      "engagement_potential": 4,
+      "topic_tags": [
+        "deposits"
+      ],
+      "user_segment_tags": [
+        "families",
+        "retirees"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May impact your FD, PPF, or small savings returns",
+      "content_angle": "Educational explainer on this deposits & savings development",
+      "affected_segments": [
+        "conservative investors",
+        "retirees",
+        "salaried"
+      ],
+      "engagement_score": 4,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "switch",
+      "action_deadline": "",
+      "cluster_id": "9f76b9d4",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "family_finance",
+      "date_parsed": true,
+      "matched_keywords": [
+        "deposit rate"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 418,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "PNB launches annuity deposit scheme with assured monthly income",
+      "summary": "PNB launches annuity deposit scheme with assured monthly income Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYzJFUVpqLXFadkpMLXNJWlNvbzVHQ2E5dzlWWlVCdDJ5UW5ZaER0WXpTNjJLVDZXaVF0dGFhSjVoYThzdkVJb3F0WUV4VGJiNTN6Y1hvY2VEbzFnMHJxcUdwZ2RUdXVTeExtWjAwMmpENHpLNjNhMnB5dDlURFVMT2FMQklRNl9samJyN3U4b0ZJamxoWTVlTWpldnVfd2FJdkI1TmVFczV6QTVmOEFZWDY5eG56MmQ4Mm5DQXZiQTE1UkljQk0zem5aSEdEalhoMzR3eWRaNi1iUzM3bklSREg2SEJVNS1pSFRxLWlCNNIB9AFBVV95cUxQak9Qc3VCOWtPdVVmRXZ3ZmYwb0lObFJoc05ldXZZNGlFRmZpdlowbFVuZ2NfNlREcFpMY2gwNm5HUEVwN25GaVFzUVFpYjA4dzBZZzdCRmhpWnNKQkZmR2lDVTlHY2M2RVR2QkZVdElFTGlVMWtkVDBlRl9Cbmh3NDhoa0M2NlFHcUdORDJXblFGS1IwcTl5Vk9yRWpjSkhwNUNCODFUeEZmNHFiVlBaVWJpbjVqTU5KMGFiTFB4UjZUcmtpQ0JLa0RSWWlXMU1ERG9UZEFCNkFRZUFvNjdqcjhzWEI0RkU3WThxOTY3NDN2eFRm?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 10:37:08 GMT",
+      "category": "Pension & NPS",
+      "relevance": "MEDIUM",
+      "relevance_score": 3,
+      "source_type": "tier2_news",
+      "source_name": "Moneycontrol_PF",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 0,
+      "retail_user_impact": 0,
+      "actionability": 0,
+      "engagement_potential": 3,
+      "topic_tags": [
+        "pension"
+      ],
+      "user_segment_tags": [
+        "retirees"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your NPS contributions, withdrawals, or pension planning",
+      "content_angle": "Educational explainer on this pension & nps development",
+      "affected_segments": [
+        "NPS subscribers",
+        "retirees",
+        "salaried"
+      ],
+      "engagement_score": 3,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "a8f5555b",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "annuity"
+      ],
+      "fulltext_status": "",
+      "word_count": 0,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "AMFI",
+      "title": "India’s IPO fundraising hits record for third straight year on mega issues, SIPs",
+      "summary": "Fund managers expect primary market fundraising to remain robust in 2027, although surpassing this year’s record may depend on the arrival of a few large issues.",
+      "url": "https://www.thehindu.com/business/markets/indias-ipo-fundraising-hits-record-for-third-straight-year-on-mega-issues-sips/article71822805.ece",
+      "pub_date": "Wed, 16 Dec 2026 21:47:03 +0530",
+      "category": "Mutual Funds",
+      "relevance": "MEDIUM",
+      "relevance_score": 3,
+      "source_type": "tier2_news",
+      "source_name": "Hindu_Business",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 2,
+      "actionability": 6,
+      "engagement_potential": 3,
+      "topic_tags": [
+        "macro",
+        "mutual_funds"
+      ],
+      "user_segment_tags": [
+        "mf_investors",
+        "stock_traders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your mutual fund investments or SIPs",
+      "content_angle": "Educational explainer on this mutual funds development",
+      "affected_segments": [
+        "MF investors",
+        "SIP holders"
+      ],
+      "engagement_score": 3,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "update",
+      "action_deadline": "",
+      "cluster_id": "fcebc6b4",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "portfolio_review",
+      "date_parsed": true,
+      "matched_keywords": [
+        "sip"
+      ],
+      "fulltext_status": "paywalled",
+      "word_count": 826,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "SEBI",
+      "title": "How a DIY Investor Can Actually Document Their Risk Profile",
+      "summary": "Written by: Sneha Rege, Reviewed & Edited by: M. Pattabiraman A few months ago, I was comparing notes with colleagues on how much we each put into SIPs every month. The numbers were very different. Same profession. Broadly similar salaries. But one had three children, another was the sole earner, and a third had grown... The post How a DIY Investor Can Actually Document Their Risk Profile appeared first on freefincal .",
+      "url": "https://freefincal.com/how-a-diy-investor-can-actually-document-their-risk-profile/",
+      "pub_date": "Thu, 17 Dec 2026 00:30:04 +0000",
+      "category": "Mutual Funds",
+      "relevance": "MEDIUM",
+      "relevance_score": 3,
+      "source_type": "blog",
+      "source_name": "Freefincal",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 2,
+      "retail_user_impact": 4,
+      "actionability": 6,
+      "engagement_potential": 3,
+      "topic_tags": [
+        "deposits",
+        "markets",
+        "mutual_funds",
+        "pension"
+      ],
+      "user_segment_tags": [
+        "families",
+        "mf_investors",
+        "retirees"
+      ],
+      "content_tags": [
+        "myth_busting"
+      ],
+      "user_impact": "May affect your mutual fund investments or SIPs",
+      "content_angle": "Educational explainer on this mutual funds development",
+      "affected_segments": [
+        "MF investors",
+        "SIP holders"
+      ],
+      "engagement_score": 3,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "push_notification",
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "file",
+      "action_deadline": "",
+      "cluster_id": "5a496622",
+      "also_covered_by": [],
+      "source_tier": "blog",
+      "nw_angle": "risk_education",
+      "date_parsed": true,
+      "matched_keywords": [
+        "sip"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 744,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Rupee strengthens against the dollar: How much cheaper is your US holiday now?",
+      "summary": "Rupee strengthens against the dollar: How much cheaper is your US holiday now? Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWDZhMFpVUlpwODNoV2VVRFVLVFh1N19JS3ZvcU5QYWtTZ0c0bHo4NHpZVlRSSjVGYlhWaW9Mem5Td0E3aDA2TFhXWE4wR1EwVnlyT0M3Um9kWXRldC0xU0dfWWhieUtEdDNtYl95VjI3VTFDYkt2QUlFNXRsVnRhZWpCTk5sajhGYllkbUh1WWFlOGpqSTNvaTNnQmdxYlpuTWpuNUFtMG51UklEdmF4STlPOHo4MEU5TmI1QV9DWTVFZ3RXLXlLVmwwR1TSAdIBQVVfeXFMTm9BRGtLYWxVYUdsQXFTcUU1R3VjQVFHQklXXzlzNnRCa0JIbjlhVGFoQ2wwVVRGTHRKcE9DMktBMzY5SnM0VGd1UEdBcnFDcjhxZGZlQnlONW1Kdm5ZNlhtV09RdGFQdTNVY2Jaa2ZXZkRFWWtVZm9fSDNNMi1rQUJXMTdoYVp4S0Z0WjY5NEp4NldYSm5VVHJvSDVwV1hmS21SRGJpaXBtbnpiVjRKNnNOaUM1SnpqeGxhakxuRER6NmprNFRxdDJrUjRDc0pYOHl3?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 11:26:30 GMT",
+      "category": "Macro & Economy",
+      "relevance": "MEDIUM",
+      "relevance_score": 2,
+      "source_type": "tier2_news",
+      "source_name": "Moneycontrol_PF",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 0,
+      "retail_user_impact": 2,
+      "actionability": 0,
+      "engagement_potential": 3,
+      "topic_tags": [
+        "macro"
+      ],
+      "user_segment_tags": [
+        "all_investors"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "Broader economic signal that may affect your portfolio",
+      "content_angle": "Educational explainer on this macro & economy development",
+      "affected_segments": [
+        "all investors"
+      ],
+      "engagement_score": 3,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "7e58d24f",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "rupee"
+      ],
+      "fulltext_status": "",
+      "word_count": 0,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "‘The best MFDs will be known for the questions they ask’",
+      "summary": "‘The best MFDs will be known for the questions they ask’ Cafemutual",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVC1QdkloQW1FRVZGME9ZdnlMZDRGOEF1MzNGT0xtWmdKSlptOHJneFJlRkpkd2FBY2EyN3J5Rm1ZemJkMGo4LUxyVEVpZGJsMnFyNjRib09aZzhiZmxtcVRxbnJ1U2NXQmNlSWZVRGxzRDBOOGtIUXJOaFZEUElxYnI2YUZWTm1MTVByaGFhZV9PLWlkOXFRa0hKcHBtdw?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 17:47:37 GMT",
+      "category": "Regulatory Update",
+      "relevance": "MEDIUM",
+      "relevance_score": 2,
+      "source_type": "tier2_news",
+      "source_name": "Cafemutual",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 0,
+      "retail_user_impact": 2,
+      "actionability": 0,
+      "engagement_potential": 3,
+      "topic_tags": [
+        "deposits"
+      ],
+      "user_segment_tags": [
+        "all_investors"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "Regulatory development relevant to your finances",
+      "content_angle": "Educational explainer on this regulatory update development",
+      "affected_segments": [
+        "all investors"
+      ],
+      "engagement_score": 3,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "e889e68e",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "mfd"
+      ],
+      "fulltext_status": "",
+      "word_count": 0,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "SEBI",
+      "title": "GAIL Dividend 2026: Maharatna PSU stock declares interim dividend for FY27 - check amount, record date",
+      "summary": "GAIL approved an interim dividend of ₹5 per share for FY27, with December 22, 2026, set as the record date. Its shares have gained 11.4% over one year, while JPMorgan downgraded the stock to Neutral, citing potential margin pressure in gas trading, petrochemicals and LPG.",
+      "url": "https://www.livemint.com/market/stock-market-news/gail-dividend-2026-maharatna-psu-stock-declares-interim-dividend-for-fy27-check-amount-record-date-11797412781429.html",
+      "pub_date": "Wed, 16 Dec 2026 15:27:33 +0530",
+      "category": "Credit & Lending",
+      "relevance": "MEDIUM",
+      "relevance_score": 4,
+      "source_type": "tier1_news",
+      "source_name": "Mint_Market",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 2,
+      "actionability": 6,
+      "engagement_potential": 2,
+      "topic_tags": [
+        "credit",
+        "markets"
+      ],
+      "user_segment_tags": [
+        "borrowers",
+        "stock_traders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your loan eligibility, credit score, or EMIs",
+      "content_angle": "Educational explainer on this credit & lending development",
+      "affected_segments": [
+        "borrowers",
+        "credit card users"
+      ],
+      "engagement_score": 2,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "verify",
+      "action_deadline": "",
+      "cluster_id": "f99b44a4",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "margin",
+        "trading"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 563,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Flight cancelled? Know your rights on refunds, compensation and insurance",
+      "summary": "IndiGo’s flight cancellations following a Microsoft Azure outage on Sunday may not be covered by travel insurance, but passengers can seek refunds, alternative flights and, in some cases, compensation under DGCA rules.",
+      "url": "https://www.livemint.com/money/personal-finance/flight-cancellations-travel-insurance-claims-indigo-11797400075460.html",
+      "pub_date": "Thu, 17 Dec 2026 07:01:09 +0530",
+      "category": "Insurance",
+      "relevance": "MEDIUM",
+      "relevance_score": 3,
+      "source_type": "tier1_news",
+      "source_name": "Mint_Money",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 4,
+      "actionability": 8,
+      "engagement_potential": 1,
+      "topic_tags": [
+        "credit",
+        "insurance"
+      ],
+      "user_segment_tags": [
+        "borrowers",
+        "hni",
+        "insurance_holders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your insurance premiums, claims, or policy terms",
+      "content_angle": "Educational explainer on this insurance development",
+      "affected_segments": [
+        "insurance holders",
+        "health insurance buyers"
+      ],
+      "engagement_score": 1,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "claim",
+      "action_deadline": "",
+      "cluster_id": "f58cd54b",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "portfolio_review",
+      "date_parsed": true,
+      "matched_keywords": [
+        "insurance"
+      ],
+      "fulltext_status": "paywalled",
+      "word_count": 1029,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "New motor insurance rules put general insurers through operational test",
+      "summary": "Four-tier policies will bring higher setup costs and dealership-level friction, even as insurers expect greater transparency to encourage customers to buy additional covers.",
+      "url": "https://www.livemint.com/insurance/new-motor-insurance-rules-put-general-insurers-through-operational-test-11797419719632.html",
+      "pub_date": "Wed, 16 Dec 2026 18:32:43 +0530",
+      "category": "Insurance",
+      "relevance": "MEDIUM",
+      "relevance_score": 3,
+      "source_type": "tier1_news",
+      "source_name": "Mint_Insurance",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 0,
+      "retail_user_impact": 2,
+      "actionability": 0,
+      "engagement_potential": 1,
+      "topic_tags": [
+        "insurance"
+      ],
+      "user_segment_tags": [
+        "insurance_holders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your insurance premiums, claims, or policy terms",
+      "content_angle": "Educational explainer on this insurance development",
+      "affected_segments": [
+        "insurance holders",
+        "health insurance buyers"
+      ],
+      "engagement_score": 1,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "5be12f2f",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "insurance"
+      ],
+      "fulltext_status": "paywalled",
+      "word_count": 57,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "India has world's largest AI talent pool with 729,100 professionals: CBRE",
+      "summary": "Six Indian cities (Bengaluru, Chennai, Delhi-NCR, Hyderabad, Mumbai and Pune) rank among the 13 global markets with over 500,000 tech workers each.",
+      "url": "https://www.business-standard.com/finance/personal-finance/india-has-world-s-largest-ai-talent-pool-with-729-100-professionals-cbre-126121600808_1.html",
+      "pub_date": "Wed, 16 Dec 2026 16:10:41 +0530",
+      "category": "Capital Markets",
+      "relevance": "MEDIUM",
+      "relevance_score": 3,
+      "source_type": "tier1_news",
+      "source_name": "BusinessStandard_PF",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 0,
+      "actionability": 6,
+      "engagement_potential": 1,
+      "topic_tags": [],
+      "user_segment_tags": [
+        "all_investors"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect stock market trading rules or your equity investments",
+      "content_angle": "Educational explainer on this capital markets development",
+      "affected_segments": [
+        "stock traders",
+        "equity investors"
+      ],
+      "engagement_score": 1,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "evergreen",
+      "evergreen_or_breaking": "evergreen",
+      "action_type": "verify",
+      "action_deadline": "",
+      "cluster_id": "24b67944",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "global market"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 587,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Uttar Pradesh's CM Kamal Yojana FAQ: Eligibility, loan benefits and application process",
+      "summary": "The Uttar Pradesh government has launched the CM Kamal Yojana to provide women with a grant and interest-free loans up to ₹10 lakh to start businesses.",
+      "url": "https://www.cnbctv18.com/personal-finance/uttar-pradesh-cm-kamal-yojana-faq-eligibility-loan-benefits-application-process-20056061.htm",
+      "pub_date": "Thu, 17 Dec 2026 08:11:00 +0530",
+      "category": "Credit & Lending",
+      "relevance": "MEDIUM",
+      "relevance_score": 3,
+      "source_type": "tier1_news",
+      "source_name": "CNBCTV18_PF",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 0,
+      "retail_user_impact": 2,
+      "actionability": 3,
+      "engagement_potential": 1,
+      "topic_tags": [
+        "credit"
+      ],
+      "user_segment_tags": [
+        "borrowers"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your loan eligibility, credit score, or EMIs",
+      "content_angle": "Educational explainer on this credit & lending development",
+      "affected_segments": [
+        "borrowers",
+        "credit card users"
+      ],
+      "engagement_score": 1,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "verify",
+      "action_deadline": "",
+      "cluster_id": "b5a53f8b",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "loan"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 78,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Carlsberg India IPO: A better bet than United Breweries?",
+      "summary": "Faster growth, healthier margins and a relative valuation discount favour long-term investors",
+      "url": "https://www.thehindubusinessline.com/portfolio/carlsberg-india-ipo-review-should-you-subscribe-valuation-united-breweries/article71824521.ece",
+      "pub_date": "Thu, 17 Dec 2026 02:13:20 +0530",
+      "category": "Capital Markets",
+      "relevance": "MEDIUM",
+      "relevance_score": 3,
+      "source_type": "tier1_news",
+      "source_name": "BusinessLine_Portfolio",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 2,
+      "actionability": 6,
+      "engagement_potential": 1,
+      "topic_tags": [],
+      "user_segment_tags": [
+        "stock_traders"
+      ],
+      "content_tags": [
+        "comparison"
+      ],
+      "user_impact": "May affect stock market trading rules or your equity investments",
+      "content_angle": "Educational explainer on this capital markets development",
+      "affected_segments": [
+        "stock traders",
+        "equity investors"
+      ],
+      "engagement_score": 1,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "developing",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "switch",
+      "action_deadline": "",
+      "cluster_id": "f99d3a69",
+      "also_covered_by": [],
+      "source_tier": "tier1_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "margin"
+      ],
+      "fulltext_status": "paywalled",
+      "word_count": 1081,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Are balanced advantage funds losing their appeal? Abakkus MF's Vinod Bhat on asset allocation and market outlook",
+      "summary": "Are balanced advantage funds losing their appeal? Abakkus MF's Vinod Bhat on asset allocation and market outlook Cafemutual",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPd1VXdUMtVDlZOXc1NkprWjZfNTAtSTBYa1dwTnJrUmlmNkcwTTdJUFJvQks4LTNEODhZa0JnOXE1RWxXZlNIeWd5NWh1cWo3U1JocGRyaXN5NnFIcGlfOFNYaXd2ZVJJZVBVaDYza0g1NDE3WFNyUnpyb01jY0FLa0xpdWNkZVVSaDFaY0pOTk1obGREOGhxOG50RHYxX3VDR0M3Z19UamJUc2h1d01ucUpGc0UwcEQwV25pdkNtUmR2RnZfbkNILUc4RE5xOC1nbENMZGlNZzFOUVJHNUczTjhWeEU4QUxrVkFz?oc=5",
+      "pub_date": "Thu, 17 Dec 2026 02:33:54 GMT",
+      "category": "Capital Markets",
+      "relevance": "MEDIUM",
+      "relevance_score": 3,
+      "source_type": "tier2_news",
+      "source_name": "Cafemutual",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 0,
+      "retail_user_impact": 0,
+      "actionability": 0,
+      "engagement_potential": 1,
+      "topic_tags": [],
+      "user_segment_tags": [
+        "all_investors"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect stock market trading rules or your equity investments",
+      "content_angle": "Educational explainer on this capital markets development",
+      "affected_segments": [
+        "stock traders",
+        "equity investors"
+      ],
+      "engagement_score": 1,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "c7699e6b",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "risk_education",
+      "date_parsed": true,
+      "matched_keywords": [
+        "mf"
+      ],
+      "fulltext_status": "",
+      "word_count": 0,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Which mutual fund categories attracted the most investor interest in 2026?",
+      "summary": "Which mutual fund categories attracted the most investor interest in 2026? Cafemutual",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZFBvS3ltaDJWV1NTdkwxR3Z6dVd6V3ZTdjNJbWxqVDRXM29KZG9KVUx0TVZLeEhOc3dTZ0N1V3FGZnJhT1N5Qk0wNVByMFFyS0dIWDg5X1pjckYyM1d1Yks3bENlWjhRZld3REd2alFVczFxUjBIX3NzakxmR3ZuNU00T0l5UkFzd0k1VEUyMHpKNVluaTNuNm52Ym5lRHE3bTUzb3NKUkV4Tm90LVdkdXpYR29TRWNlOVE?oc=5",
+      "pub_date": "Thu, 17 Dec 2026 02:30:53 GMT",
+      "category": "Mutual Funds",
+      "relevance": "MEDIUM",
+      "relevance_score": 3,
+      "source_type": "tier2_news",
+      "source_name": "Cafemutual",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 2,
+      "retail_user_impact": 4,
+      "actionability": 0,
+      "engagement_potential": 1,
+      "topic_tags": [
+        "mutual_funds"
+      ],
+      "user_segment_tags": [
+        "mf_investors"
+      ],
+      "content_tags": [
+        "comparison"
+      ],
+      "user_impact": "May affect your mutual fund investments or SIPs",
+      "content_angle": "Educational explainer on this mutual funds development",
+      "affected_segments": [
+        "MF investors",
+        "SIP holders"
+      ],
+      "engagement_score": 1,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "c87ee4c2",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "portfolio_review",
+      "date_parsed": true,
+      "matched_keywords": [
+        "mutual fund"
+      ],
+      "fulltext_status": "",
+      "word_count": 0,
+      "fulltext_keywords": []
+    }
+  ],
+  "more_items": [
+    {
+      "regulator": "MoF/Other",
+      "title": "10-year rolling returns across large-, mid- and small-cap show no negative instances - Abakkus MF",
+      "summary": "10-year rolling returns across large-, mid- and small-cap show no negative instances - Abakkus MF Cafemutual",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWTR1dXpDeVNDNEVYWG5Ta0V4MU9kTjlZVnBqMEZab0hNcFNnSTBoNXU0Q2VXU0N3U1RwRUdneDBGaXFFZ3FMeGl6TzREa2NtVkZaOWxUTk9oaXpzMk1UenEzVVlZSm5PeXoxc01tZC1zM1puazZsZFNPZTExY0NlYkNlRmZOdXpwS1prTmc0Y2xyTG5SZmJiUWJKTnVVbkFCSUxITnBwVFNyNXozM1o4THRWcVBvTmtobXJzY3RqbEl5cl9KVVgtQ1Y5U0xRS2xH?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 12:12:12 GMT",
+      "category": "Mutual Funds",
+      "relevance": "MEDIUM",
+      "relevance_score": 3,
+      "source_type": "tier2_news",
+      "source_name": "Cafemutual",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 0,
+      "retail_user_impact": 0,
+      "actionability": 3,
+      "engagement_potential": 1,
+      "topic_tags": [],
+      "user_segment_tags": [
+        "all_investors"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your mutual fund investments or SIPs",
+      "content_angle": "Educational explainer on this mutual funds development",
+      "affected_segments": [
+        "MF investors",
+        "SIP holders"
+      ],
+      "engagement_score": 1,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "file",
+      "action_deadline": "",
+      "cluster_id": "0656f0a4",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "portfolio_review",
+      "date_parsed": true,
+      "matched_keywords": [
+        "mf"
+      ],
+      "fulltext_status": "",
+      "word_count": 0,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Carlsberg IPO: A strong brewer with a record to explain",
+      "summary": "Carlsberg India's Rs 3,673 crore IPO is an offer for sale at Rs 404-425. We weigh its margins over United Breweries against leased brands, a cartel record and price.",
+      "url": "https://www.valueresearchonline.com/stories/230533/carlsberg-india-ipo-review/",
+      "pub_date": "Wed, 16 Dec 2026 18:15:36 +0530",
+      "category": "Capital Markets",
+      "relevance": "MEDIUM",
+      "relevance_score": 2,
+      "source_type": "tier2_news",
+      "source_name": "VROnline",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 0,
+      "actionability": 6,
+      "engagement_potential": 1,
+      "topic_tags": [
+        "credit",
+        "insurance"
+      ],
+      "user_segment_tags": [
+        "borrowers",
+        "insurance_holders",
+        "stock_traders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect stock market trading rules or your equity investments",
+      "content_angle": "Educational explainer on this capital markets development",
+      "affected_segments": [
+        "stock traders",
+        "equity investors"
+      ],
+      "engagement_score": 1,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "file",
+      "action_deadline": "",
+      "cluster_id": "5f72112a",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "margin"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 1028,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "AMFI",
+      "title": "Meet the winners of AMFI Partners in Excellence Awards 2026",
+      "summary": "Meet the winners of AMFI Partners in Excellence Awards 2026 Cafemutual",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWFh4TXFWUVhnUnUwWnJieTlFNDVEdnZfNER1Y184Rzh4Y29vV3pnbC1iUEk5cS1zdk14NV9zTWYwZ0tzSC1uSjR4YnFVVzlZZlRzS0dOTS1SWnYtZDAwaXpLakVXcFVadVVVRkFQV2Zsd2ZmbVppQWFZX1VNaWc4QlFoY2ZoZktpeUhDQ3FSOU1jSHRFWjRTUlVna291a2QxdlBqMw?oc=5",
+      "pub_date": "Wed, 16 Dec 2026 17:32:48 GMT",
+      "category": "Mutual Funds",
+      "relevance": "MEDIUM",
+      "relevance_score": 2,
+      "source_type": "tier2_news",
+      "source_name": "Cafemutual",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 1,
+      "retail_user_impact": 0,
+      "actionability": 0,
+      "engagement_potential": 1,
+      "topic_tags": [
+        "mutual_funds"
+      ],
+      "user_segment_tags": [
+        "all_investors"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your mutual fund investments or SIPs",
+      "content_angle": "Educational explainer on this mutual funds development",
+      "affected_segments": [
+        "MF investors",
+        "SIP holders"
+      ],
+      "engagement_score": 1,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "none",
+      "action_deadline": "",
+      "cluster_id": "b89ce7f7",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "amfi"
+      ],
+      "fulltext_status": "",
+      "word_count": 0,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "UK PM warns AI-led cyber attacks could target bank accounts",
+      "summary": "“There is a concern, if you take the financial system, what could that mean if it went down and people couldn’t access their funds,” UK Prime Minister Andy Burnham told reporters at the Group of 20 summit in Florida on Tuesday. Banks could be targeted by AI-enabled cyberattacks, leaving people unable to withdraw money from […] The post UK PM warns AI-led cyber attacks could target bank accounts first appeared on Asia Insurance Post .",
+      "url": "https://asiainsurancepost.com/archives/87078",
+      "pub_date": "Wed, 16 Dec 2026 20:26:57 +0000",
+      "category": "Insurance",
+      "relevance": "MEDIUM",
+      "relevance_score": 2,
+      "source_type": "tier2_news",
+      "source_name": "AsiaInsurancePost",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 2,
+      "actionability": 6,
+      "engagement_potential": 1,
+      "topic_tags": [
+        "credit",
+        "insurance"
+      ],
+      "user_segment_tags": [
+        "borrowers",
+        "insurance_holders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your insurance premiums, claims, or policy terms",
+      "content_angle": "Educational explainer on this insurance development",
+      "affected_segments": [
+        "insurance holders",
+        "health insurance buyers"
+      ],
+      "engagement_score": 1,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "push_notification"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "claim",
+      "action_deadline": "",
+      "cluster_id": "6ff2cdbf",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "portfolio_review",
+      "date_parsed": true,
+      "matched_keywords": [
+        "insurance"
+      ],
+      "fulltext_status": "feed",
+      "word_count": 353,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
+      "summary": "The lawsuit comes after US President Donald Trump rejected international oversight of AI at the G20 summit this week. Trump said he would discuss potential AI safeguards with Chinese President Xi Jinping on Tuesday, suggesting Washington would be reluctant to impose restrictions unless Beijing did the same. Four US states have sued major American and […] The post Four US states sue American, Chinese AI giants, demand independent safety oversight first appeared on Asia Insurance Post .",
+      "url": "https://asiainsurancepost.com/archives/87076",
+      "pub_date": "Wed, 16 Dec 2026 20:09:48 +0000",
+      "category": "Insurance",
+      "relevance": "MEDIUM",
+      "relevance_score": 2,
+      "source_type": "tier2_news",
+      "source_name": "AsiaInsurancePost",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 2,
+      "actionability": 6,
+      "engagement_potential": 1,
+      "topic_tags": [
+        "insurance"
+      ],
+      "user_segment_tags": [
+        "insurance_holders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your insurance premiums, claims, or policy terms",
+      "content_angle": "Educational explainer on this insurance development",
+      "affected_segments": [
+        "insurance holders",
+        "health insurance buyers"
+      ],
+      "engagement_score": 1,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "file",
+      "action_deadline": "",
+      "cluster_id": "55412ce7",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "insurance"
+      ],
+      "fulltext_status": "feed",
+      "word_count": 581,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "EV adoption accelerates in India with passenger car penetration touching 8%, says ACMA leadership",
+      "summary": "“Two-wheelers, three-wheelers were quite a leader. Two-wheelers are growing, and passenger cars and four-wheelers are still quite low, right? We were close to about 4% in the last year. Already, if you look at this year, some months have reached about 8% in terms of passenger car electric sales,” Vinnie Mehta, Director General of ACMA […] The post EV adoption accelerates in India with passenger car penetration touching 8%, says ACMA leadership first appeared on Asia Insurance Post .",
+      "url": "https://asiainsurancepost.com/archives/87067",
+      "pub_date": "Wed, 16 Dec 2026 14:12:37 +0000",
+      "category": "Insurance",
+      "relevance": "MEDIUM",
+      "relevance_score": 2,
+      "source_type": "tier2_news",
+      "source_name": "AsiaInsurancePost",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 0,
+      "retail_user_impact": 2,
+      "actionability": 3,
+      "engagement_potential": 1,
+      "topic_tags": [
+        "insurance"
+      ],
+      "user_segment_tags": [
+        "insurance_holders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your insurance premiums, claims, or policy terms",
+      "content_angle": "Educational explainer on this insurance development",
+      "affected_segments": [
+        "insurance holders",
+        "health insurance buyers"
+      ],
+      "engagement_score": 1,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "switch",
+      "action_deadline": "",
+      "cluster_id": "2d04339f",
+      "also_covered_by": [],
+      "source_tier": "tier2_news",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "insurance"
+      ],
+      "fulltext_status": "feed",
+      "word_count": 538,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Why are foreign investors coming back to India?",
+      "summary": "An explainer on why foreign investors seem to be romancing the Indian markets yet again.",
+      "url": "https://finshots.in/archive/why-are-foreign-investors-coming-back-to-india/",
+      "pub_date": "Thu, 17 Dec 2026 01:30:28 GMT",
+      "category": "Capital Markets",
+      "relevance": "MEDIUM",
+      "relevance_score": 2,
+      "source_type": "blog",
+      "source_name": "Finshots",
+      "circular_ref": "",
+      "action_required": true,
+      "regulatory_importance": 0,
+      "retail_user_impact": 2,
+      "actionability": 6,
+      "engagement_potential": 1,
+      "topic_tags": [
+        "credit",
+        "insurance",
+        "markets",
+        "mutual_funds"
+      ],
+      "user_segment_tags": [
+        "borrowers",
+        "families",
+        "insurance_holders",
+        "mf_investors",
+        "stock_traders"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect stock market trading rules or your equity investments",
+      "content_angle": "Educational explainer on this capital markets development",
+      "affected_segments": [
+        "stock traders",
+        "equity investors"
+      ],
+      "engagement_score": 1,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "file",
+      "action_deadline": "",
+      "cluster_id": "559d264d",
+      "also_covered_by": [],
+      "source_tier": "blog",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "foreign investor"
+      ],
+      "fulltext_status": "feed",
+      "word_count": 1378,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "50% Cashback on Forex Markup Fees for IndusInd Bank Credit Cards",
+      "summary": "IndusInd Bank is offering 50% cashback on forex markup fees charged on international transactions made using its credit cards. The campaign is valid from December 7, 2026, to January 31, 2027, and is available to selected cardholders who have received communication from the bank. Interestingly, the bank has divided this campaign into two categories. One […]",
+      "url": "https://cardinsider.com/blog/indusind-bank-credit-card-forex-cashback/",
+      "pub_date": "Wed, 16 Dec 2026 12:05:45 +0000",
+      "category": "Credit & Lending",
+      "relevance": "MEDIUM",
+      "relevance_score": 2,
+      "source_type": "blog",
+      "source_name": "CardInsider",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 2,
+      "retail_user_impact": 2,
+      "actionability": 3,
+      "engagement_potential": 1,
+      "topic_tags": [
+        "credit"
+      ],
+      "user_segment_tags": [
+        "borrowers"
+      ],
+      "content_tags": [
+        "informational"
+      ],
+      "user_impact": "May affect your loan eligibility, credit score, or EMIs",
+      "content_angle": "Educational explainer on this credit & lending development",
+      "affected_segments": [
+        "borrowers",
+        "credit card users"
+      ],
+      "engagement_score": 1,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "switch",
+      "action_deadline": "",
+      "cluster_id": "66574078",
+      "also_covered_by": [],
+      "source_tier": "blog",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "credit card"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 267,
+      "fulltext_keywords": []
+    },
+    {
+      "regulator": "MoF/Other",
+      "title": "Earn Up to 250 EDGE Reward Points With Axis Bank Credit Card Bill Payment Offer",
+      "summary": "One expense that is common to almost every household, yet surprisingly difficult to earn rewards on, is utility bill payments. Whether it’s your electricity bill, water bill or gas booking, these are expenses we all have to make every month. However, finding a credit card that actually rewards you for these payments isn’t always easy. […]",
+      "url": "https://cardinsider.com/blog/axis-bank-credit-card-bill-payment-offer/",
+      "pub_date": "Wed, 16 Dec 2026 11:55:04 +0000",
+      "category": "Credit & Lending",
+      "relevance": "MEDIUM",
+      "relevance_score": 2,
+      "source_type": "blog",
+      "source_name": "CardInsider",
+      "circular_ref": "",
+      "action_required": false,
+      "regulatory_importance": 2,
+      "retail_user_impact": 4,
+      "actionability": 3,
+      "engagement_potential": 1,
+      "topic_tags": [
+        "credit"
+      ],
+      "user_segment_tags": [
+        "borrowers"
+      ],
+      "content_tags": [
+        "myth_busting"
+      ],
+      "user_impact": "May affect your loan eligibility, credit score, or EMIs",
+      "content_angle": "Educational explainer on this credit & lending development",
+      "affected_segments": [
+        "borrowers",
+        "credit card users"
+      ],
+      "engagement_score": 1,
+      "urgency": "awareness",
+      "possible_content_formats": [
+        "blog"
+      ],
+      "story_maturity": "confirmed",
+      "evergreen_or_breaking": "breaking",
+      "action_type": "switch",
+      "action_deadline": "",
+      "cluster_id": "388c964c",
+      "also_covered_by": [],
+      "source_tier": "blog",
+      "nw_angle": "wealth_checkup",
+      "date_parsed": true,
+      "matched_keywords": [
+        "credit card"
+      ],
+      "fulltext_status": "ok",
+      "word_count": 219,
+      "fulltext_keywords": []
+    }
+  ],
+  "low_items": [],
+  "uncertain_date_items": [],
+  "exclusion_log": [
+    {
+      "title": "Conversion/Switch of Government of India Dated Securities",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206",
+      "reason": "not_relevant",
+      "source": "RBI_PressReleases"
+    },
+    {
+      "title": "Treasury Bills: Full Auction Result",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64205",
+      "reason": "not_relevant",
+      "source": "RBI_PressReleases"
+    },
+    {
+      "title": "91-Day, 182-Day and 364-Day T-Bill Auction Result: Cut-off",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64204",
+      "reason": "not_relevant",
+      "source": "RBI_PressReleases"
+    },
+    {
+      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 16, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64203",
+      "reason": "noise_pattern",
+      "source": "RBI_PressReleases"
+    },
+    {
+      "title": "Money Market Operations as on December 15, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202",
+      "reason": "noise_pattern",
+      "source": "RBI_PressReleases"
+    },
+    {
+      "title": "RBI Issues Amendment Directions on ‘Branch Authorisation’",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201",
+      "reason": "not_relevant",
+      "source": "RBI_PressReleases"
+    },
+    {
+      "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 16, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64200",
+      "reason": "noise_pattern",
+      "source": "RBI_PressReleases"
+    },
+    {
+      "title": "State Government Securities - Full Auction Result",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64198",
+      "reason": "not_relevant",
+      "source": "RBI_PressReleases"
+    },
+    {
+      "title": "Result of Yield/Price Based Auction of State Government Securities",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64197",
+      "reason": "noise_pattern",
+      "source": "RBI_PressReleases"
+    },
+    {
+      "title": "CBDT has issued a corrigendum to Notification No. 161/2026, dated 27th November, 2026, substituting Sl. No. 9 in Part B ",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification-no-166-2026.pdf##",
+      "reason": "noise_pattern",
+      "source": "CBDT_EFiling_News"
+    },
+    {
+      "title": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0",
+      "reason": "not_relevant",
+      "source": "RBI_Notifications"
+    },
+    {
+      "title": "Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13792&Mode=0",
+      "reason": "not_relevant",
+      "source": "RBI_Notifications"
+    },
+    {
+      "title": "Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0",
+      "reason": "not_relevant",
+      "source": "RBI_Notifications"
+    },
+    {
+      "title": "Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
+      "reason": "not_relevant",
+      "source": "RBI_Notifications"
+    },
+    {
+      "title": "Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0",
+      "reason": "not_relevant",
+      "source": "RBI_Notifications"
+    },
+    {
+      "title": "Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
+      "reason": "not_relevant",
+      "source": "RBI_Notifications"
+    },
+    {
+      "title": "Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
+      "reason": "not_relevant",
+      "source": "RBI_Notifications"
+    },
+    {
+      "title": "Swap Facility for FCNR (B) Deposits",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
+      "reason": "not_relevant",
+      "source": "RBI_Notifications"
+    },
+    {
+      "title": "Listing of further issues of securities",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML78021.pdf",
+      "reason": "not_relevant",
+      "source": "NSE_Circulars"
+    },
+    {
+      "title": "Listing of Equity Shares of Lalbaba Engineering Limited (IPO)",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML78020.zip",
+      "reason": "noise_pattern",
+      "source": "NSE_Circulars"
+    },
+    {
+      "title": "SEBI directions pursuant to SAT Order in the matter of Mauria Udyog for DK Jain Properties Private Limited",
+      "url": "https://nsearchives.nseindia.com/content/circulars/INVG78019.zip",
+      "reason": "noise_pattern",
+      "source": "NSE_Circulars"
+    },
+    {
+      "title": "Listing of privately placed securities on the debt market segment of the Exchange",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML78018.pdf",
+      "reason": "not_relevant",
+      "source": "NSE_Circulars"
+    },
+    {
+      "title": "Listing of privately placed securities on capital market segment",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML78016.pdf",
+      "reason": "not_relevant",
+      "source": "NSE_Circulars"
+    },
+    {
+      "title": "Availability of Jio BlackRock CRISIL-IBX AAA Financial Services Index - Sep 2027 and Jio BlackRock CRISIL-IBX AAA NBFC I",
+      "url": "https://nsearchives.nseindia.com/content/circulars/NMF78011.pdf",
+      "reason": "noise_pattern",
+      "source": "NSE_Circulars"
+    },
+    {
+      "title": "List of securities further admitted to dealings on Debt Segment issued by Adani Enterprises Limited",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML78010.zip",
+      "reason": "noise_pattern",
+      "source": "NSE_Circulars"
+    },
+    {
+      "title": "Reminder for Submission of Cyber Security & Cyber Resilience Audit Report for the period ending September 30, 2026",
+      "url": "https://nsearchives.nseindia.com/content/circulars/INSP78009.pdf",
+      "reason": "not_relevant",
+      "source": "NSE_Circulars"
+    },
+    {
+      "title": "Suspension of trading in Non -Convertible Debentures - IIFL Home Finance Limited",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML78008.pdf",
+      "reason": "noise_pattern",
+      "source": "NSE_Circulars"
+    },
+    {
+      "title": "Listing of further issue of Bharti Airtel Limited",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML78006.pdf",
+      "reason": "noise_pattern",
+      "source": "NSE_Circulars"
+    },
+    {
+      "title": "Applicability of Short-Term Additional Surveillance Measure (ST-ASM)",
+      "url": "https://nsearchives.nseindia.com/content/circulars/SURV78005.zip",
+      "reason": "noise_pattern",
+      "source": "NSE_Circulars"
+    },
+    {
+      "title": "Applicability of Additional Surveillance Measure (ASM)",
+      "url": "https://nsearchives.nseindia.com/content/circulars/SURV78004.zip",
+      "reason": "noise_pattern",
+      "source": "NSE_Circulars"
+    },
+    {
+      "title": "Applicability of Enhanced Surveillance Measure (ESM)",
+      "url": "https://nsearchives.nseindia.com/content/circulars/SURV78003.zip",
+      "reason": "noise_pattern",
+      "source": "NSE_Circulars"
+    },
+    {
+      "title": "Listing of Equity Shares of Lalbaba Engineering Limited (IPO)",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML78002.pdf",
+      "reason": "noise_pattern",
+      "source": "NSE_Circulars"
+    },
+    {
+      "title": "Listing of Equity Shares of Social Worth Technologies Limited (IPO)",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML78001.zip",
+      "reason": "noise_pattern",
+      "source": "NSE_Circulars"
+    },
+    {
+      "title": "Trade for Trade - Aditya Creative Ornaments Limited (SME IPO)",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML78000.pdf",
+      "reason": "noise_pattern",
+      "source": "NSE_Circulars"
+    },
+    {
+      "title": "Listing of Equity Shares of Social Worth Technologies Limited (IPO)",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CML77999.pdf",
+      "reason": "noise_pattern",
+      "source": "NSE_Circulars"
+    },
+    {
+      "title": "Additional Exposure Margin on Securities under MWPL",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMPT77998.zip",
+      "reason": "noise_pattern",
+      "source": "NSE_Circulars"
+    },
+    {
+      "title": "Daily Bulletin",
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261216-46/20261216-46.pdf",
+      "reason": "not_relevant",
+      "source": "BSE_Notices"
+    },
+    {
+      "title": "Bonus Issue of CHOICE INTERNATIONAL LTD. (Scrip Code-531358)",
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261216-45/20261216-45.pdf",
+      "reason": "not_relevant",
+      "source": "BSE_Notices"
+    },
+    {
+      "title": "Rights Issue of CAMLIN FINE SCIENCES LTD (Scrip Code- 532834)",
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261216-44/20261216-44.pdf",
+      "reason": "not_relevant",
+      "source": "BSE_Notices"
+    },
+    {
+      "title": "Part Redemption of Debentures and Bonds of Companies",
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261216-43/20261216-43.pdf",
+      "reason": "not_relevant",
+      "source": "BSE_Notices"
+    },
+    {
+      "title": "Resolution Plan -Suspension due to Reduction of Equity share Capital of Quadrant Televentures Ltd (Scrip code:-511116)",
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261216-42/20261216-42.pdf",
+      "reason": "not_relevant",
+      "source": "BSE_Notices"
+    },
+    {
+      "title": "Public issue of CARLSBERG INDIA LIMITED- Allocation to Anchor Investor",
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261216-41/20261216-41.pdf",
+      "reason": "not_relevant",
+      "source": "BSE_Notices"
+    },
+    {
+      "title": "SAT Order in the matter of Mauria Udyog Ltd. and 4 other scrips (Appeal No. 369 of 2026) Noticee D K Jain Properties Pri",
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261216-40/20261216-40.pdf",
+      "reason": "noise_pattern",
+      "source": "BSE_Notices"
+    },
+    {
+      "title": "Public issue of HOTEL POLO TOWERS LIMITED- Allocation to Anchor Investor",
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261216-39/20261216-39.pdf",
+      "reason": "not_relevant",
+      "source": "BSE_Notices"
+    },
+    {
+      "title": "Listing of Equity Shares of Social Worth Technologies Limited",
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261216-38/20261216-38.pdf",
+      "reason": "noise_pattern",
+      "source": "BSE_Notices"
+    },
+    {
+      "title": "Applicability of Short Term Additional Surveillance Measure (ST-ASM)",
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261216-37/20261216-37.pdf",
+      "reason": "noise_pattern",
+      "source": "BSE_Notices"
+    },
+    {
+      "title": "Applicability of Long Term Additional Surveillance Measure (LT-ASM)",
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261216-36/20261216-36.pdf",
+      "reason": "noise_pattern",
+      "source": "BSE_Notices"
+    },
+    {
+      "title": "CHANGES IN PRICE BAND",
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261216-35/20261216-35.pdf",
+      "reason": "not_relevant",
+      "source": "BSE_Notices"
+    },
+    {
+      "title": "Graded Surveillance Measure (GSM) - List of securities moving into their respective GSM Stages",
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261216-34/20261216-34.pdf",
+      "reason": "noise_pattern",
+      "source": "BSE_Notices"
+    },
+    {
+      "title": "Enhanced Surveillance Measure (ESM)",
+      "url": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261216-33/20261216-33.pdf",
+      "reason": "noise_pattern",
+      "source": "BSE_Notices"
+    }
+  ],
+  "official_items": 11,
+  "scraper_meta": {
+    "sources_configured": 77,
+    "sources_ok": 67,
+    "official_sources": 17,
+    "news_sources": 60,
+    "fulltext": {
+      "paywalled": 8,
+      "ok": 43,
+      "blocked": 1,
+      "feed": 7
+    },
+    "source_alerts": [
+      {
+        "source": "ET_Wealth_Spend",
+        "group": "News",
+        "status": "stale",
+        "http": 200,
+        "days_failing": 30,
+        "dead": true,
+        "detail": "newest item is from 2026-09-30"
+      },
+      {
+        "source": "FinancialExpress_Money",
+        "group": "News",
+        "status": "http_error",
+        "http": 403,
+        "days_failing": 3,
+        "dead": true,
+        "detail": "HTTP 403"
+      },
+      {
+        "source": "FinancialExpress_Tax",
+        "group": "News",
+        "status": "http_error",
+        "http": 403,
+        "days_failing": 3,
+        "dead": true,
+        "detail": "HTTP 403"
+      },
+      {
+        "source": "FinancialExpress_MF",
+        "group": "News",
+        "status": "http_error",
+        "http": 403,
+        "days_failing": 3,
+        "dead": true,
+        "detail": "HTTP 403"
+      },
+      {
+        "source": "FinancialExpress_Insurance",
+        "group": "News",
+        "status": "http_error",
+        "http": 403,
+        "days_failing": 25,
+        "dead": true,
+        "detail": "HTTP 403"
+      },
+      {
+        "source": "Moneycontrol_MF",
+        "group": "News",
+        "status": "empty",
+        "http": 200,
+        "days_failing": 7,
+        "dead": true,
+        "detail": "page loaded but no items found (layout or feed URL may have changed)"
+      },
+      {
+        "source": "IndianExpress_Business",
+        "group": "News",
+        "status": "http_error",
+        "http": 403,
+        "days_failing": 3,
+        "dead": true,
+        "detail": "HTTP 403"
+      },
+      {
+        "source": "IndianExpress_Banking",
+        "group": "News",
+        "status": "http_error",
+        "http": 403,
+        "days_failing": 3,
+        "dead": true,
+        "detail": "HTTP 403"
+      },
+      {
+        "source": "BasuNivesh",
+        "group": "News",
+        "status": "http_error",
+        "http": 403,
+        "days_failing": 15,
+        "dead": true,
+        "detail": "HTTP 403"
+      },
+      {
+        "source": "Taxscan",
+        "group": "News",
+        "status": "http_error",
+        "http": 403,
+        "days_failing": 15,
+        "dead": true,
+        "detail": "HTTP 403"
+      }
+    ],
+    "per_source": {
+      "SEBI_Circulars": {
+        "fetched": 25,
+        "recent": 3,
+        "relevant": 1,
+        "status": "ok"
+      },
+      "SEBI_MasterCirculars": {
+        "fetched": 25,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "SEBI_PressReleases": {
+        "fetched": 25,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "SEBI_ConsultationPapers": {
+        "fetched": 25,
+        "recent": 1,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "RBI_PressReleases": {
+        "fetched": 10,
+        "recent": 10,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "RBI_Notifications": {
+        "fetched": 10,
+        "recent": 8,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "RBI_Speeches": {
+        "fetched": 10,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "CBDT_EFiling_News": {
+        "fetched": 10,
+        "recent": 3,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "IRDAI_Circulars": {
+        "fetched": 21,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "IRDAI_PressReleases": {
+        "fetched": 42,
+        "recent": 9,
+        "relevant": 3,
+        "status": "ok"
+      },
+      "PFRDA_Circulars": {
+        "fetched": 10,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "PFRDA_PressReleases": {
+        "fetched": 10,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "NPSTrust_Circulars": {
+        "fetched": 20,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "AMFI_Circulars": {
+        "fetched": 46,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "PIB": {
+        "fetched": 20,
+        "recent": 20,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "NSE_Circulars": {
+        "fetched": 24,
+        "recent": 24,
+        "relevant": 6,
+        "status": "ok"
+      },
+      "BSE_Notices": {
+        "fetched": 46,
+        "recent": 40,
+        "relevant": 3,
+        "status": "ok"
+      },
+      "Mint_Money": {
+        "fetched": 35,
+        "recent": 35,
+        "relevant": 6,
+        "status": "ok"
+      },
+      "Mint_Economy": {
+        "fetched": 35,
+        "recent": 9,
+        "relevant": 1,
+        "status": "ok"
+      },
+      "Mint_Market": {
+        "fetched": 35,
+        "recent": 35,
+        "relevant": 7,
+        "status": "ok"
+      },
+      "Mint_Insurance": {
+        "fetched": 35,
+        "recent": 1,
+        "relevant": 1,
+        "status": "ok"
+      },
+      "ET_Wealth": {
+        "fetched": 50,
+        "recent": 6,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "ET_Wealth_Tax": {
+        "fetched": 50,
+        "recent": 2,
+        "relevant": 2,
+        "status": "ok"
+      },
+      "ET_Wealth_Invest": {
+        "fetched": 50,
+        "recent": 9,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "ET_Wealth_Save": {
+        "fetched": 50,
+        "recent": 3,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "ET_Wealth_Borrow": {
+        "fetched": 50,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "ET_Wealth_Spend": {
+        "fetched": 20,
+        "recent": 0,
+        "relevant": 0,
+        "status": "stale"
+      },
+      "ET_Wealth_PFNews": {
+        "fetched": 50,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "ET_MF": {
+        "fetched": 50,
+        "recent": 2,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "ET_MF_News": {
+        "fetched": 50,
+        "recent": 1,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "ET_Banking_Finance": {
+        "fetched": 50,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "ET_BFSI": {
+        "fetched": 10,
+        "recent": 2,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "BusinessStandard_Economy": {
+        "fetched": 35,
+        "recent": 21,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "BusinessStandard_Markets": {
+        "fetched": 35,
+        "recent": 31,
+        "relevant": 3,
+        "status": "ok"
+      },
+      "BusinessStandard_Finance": {
+        "fetched": 35,
+        "recent": 11,
+        "relevant": 3,
+        "status": "ok"
+      },
+      "BusinessStandard_PF": {
+        "fetched": 35,
+        "recent": 6,
+        "relevant": 2,
+        "status": "ok"
+      },
+      "BusinessStandard_Insurance": {
+        "fetched": 35,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "BusinessStandard_Investment": {
+        "fetched": 29,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "BusinessStandard_Banking": {
+        "fetched": 35,
+        "recent": 2,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "CNBCTV18_PF": {
+        "fetched": 200,
+        "recent": 23,
+        "relevant": 5,
+        "status": "ok"
+      },
+      "CNBCTV18_Economy": {
+        "fetched": 200,
+        "recent": 20,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "BusinessLine_Money": {
+        "fetched": 60,
+        "recent": 14,
+        "relevant": 1,
+        "status": "ok"
+      },
+      "BusinessLine_Portfolio": {
+        "fetched": 60,
+        "recent": 6,
+        "relevant": 2,
+        "status": "ok"
+      },
+      "BusinessLine_Economy": {
+        "fetched": 60,
+        "recent": 29,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "FinancialExpress_Money": {
+        "fetched": 0,
+        "recent": 0,
+        "relevant": 0,
+        "status": "http_error"
+      },
+      "FinancialExpress_Tax": {
+        "fetched": 0,
+        "recent": 0,
+        "relevant": 0,
+        "status": "http_error"
+      },
+      "FinancialExpress_MF": {
+        "fetched": 0,
+        "recent": 0,
+        "relevant": 0,
+        "status": "http_error"
+      },
+      "FinancialExpress_Insurance": {
+        "fetched": 0,
+        "recent": 0,
+        "relevant": 0,
+        "status": "http_error"
+      },
+      "Moneycontrol_PF": {
+        "fetched": 14,
+        "recent": 14,
+        "relevant": 3,
+        "status": "ok"
+      },
+      "Moneycontrol_MF": {
+        "fetched": 0,
+        "recent": 0,
+        "relevant": 0,
+        "status": "empty"
+      },
+      "NDTV_Business": {
+        "fetched": 20,
+        "recent": 20,
+        "relevant": 1,
+        "status": "ok"
+      },
+      "Hindu_Business": {
+        "fetched": 60,
+        "recent": 23,
+        "relevant": 2,
+        "status": "ok"
+      },
+      "IndianExpress_Business": {
+        "fetched": 0,
+        "recent": 0,
+        "relevant": 0,
+        "status": "http_error"
+      },
+      "IndianExpress_Banking": {
+        "fetched": 0,
+        "recent": 0,
+        "relevant": 0,
+        "status": "http_error"
+      },
+      "HT_Business": {
+        "fetched": 11,
+        "recent": 8,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "TOI_Business": {
+        "fetched": 20,
+        "recent": 18,
+        "relevant": 1,
+        "status": "ok"
+      },
+      "BusinessToday": {
+        "fetched": 119,
+        "recent": 37,
+        "relevant": 5,
+        "status": "ok"
+      },
+      "VROnline": {
+        "fetched": 20,
+        "recent": 6,
+        "relevant": 1,
+        "status": "ok"
+      },
+      "Morningstar_Insights": {
+        "fetched": 17,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "Cafemutual": {
+        "fetched": 31,
+        "recent": 13,
+        "relevant": 8,
+        "status": "ok"
+      },
+      "Freefincal": {
+        "fetched": 20,
+        "recent": 1,
+        "relevant": 1,
+        "status": "ok"
+      },
+      "PrimeInvestor": {
+        "fetched": 150,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "Zerodha_ZConnect": {
+        "fetched": 50,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "Zerodha_Varsity": {
+        "fetched": 15,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "ETMoney_Learn": {
+        "fetched": 500,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "Finshots": {
+        "fetched": 15,
+        "recent": 1,
+        "relevant": 1,
+        "status": "ok"
+      },
+      "Jagoinvestor": {
+        "fetched": 100,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "BasuNivesh": {
+        "fetched": 0,
+        "recent": 0,
+        "relevant": 0,
+        "status": "http_error"
+      },
+      "Relakhs": {
+        "fetched": 10,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "StableInvestor": {
+        "fetched": 10,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "TaxGuru_IncomeTax": {
+        "fetched": 75,
+        "recent": 40,
+        "relevant": 7,
+        "status": "ok"
+      },
+      "TaxGuru": {
+        "fetched": 75,
+        "recent": 40,
+        "relevant": 3,
+        "status": "ok"
+      },
+      "Taxscan": {
+        "fetched": 0,
+        "recent": 0,
+        "relevant": 0,
+        "status": "http_error"
+      },
+      "AsiaInsurancePost": {
+        "fetched": 10,
+        "recent": 7,
+        "relevant": 6,
+        "status": "ok"
+      },
+      "CardExpert": {
+        "fetched": 10,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      },
+      "CardInsider": {
+        "fetched": 12,
+        "recent": 2,
+        "relevant": 2,
+        "status": "ok"
+      },
+      "LiveFromALounge": {
+        "fetched": 10,
+        "recent": 0,
+        "relevant": 0,
+        "status": "ok"
+      }
+    }
+  }
+}
