@@ -1,18 +1,4 @@
 {
-  "2026-11-18": {
-    "mutual_funds": 30,
-    "deposits": 10,
-    "gold": 6,
-    "credit": 18,
-    "insurance": 12,
-    "protection": 7,
-    "tax": 16,
-    "pension": 9,
-    "macro": 24,
-    "markets": 24,
-    "rates": 9,
-    "real_estate": 4
-  },
   "2026-11-19": {
     "deposits": 13,
     "gold": 11,
@@ -417,5 +403,19 @@
     "deposits": 9,
     "gold": 6,
     "real_estate": 4
+  },
+  "2026-12-19": {
+    "rates": 20,
+    "pension": 6,
+    "markets": 21,
+    "macro": 17,
+    "tax": 12,
+    "mutual_funds": 22,
+    "real_estate": 3,
+    "credit": 18,
+    "deposits": 6,
+    "gold": 8,
+    "insurance": 13,
+    "protection": 4
   }
 }
